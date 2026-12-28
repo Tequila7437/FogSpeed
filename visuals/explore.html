@@ -1,0 +1,52 @@
+<section id="speed-view" hidden>
+  <header><h1>90 paired drives on empty streets</h1>
+    <select id="fog" aria-label="Visibility and fog model">
+      <option value="LF20">20 m · Calibrated fog</option>
+      <option value="LF40">40 m · Calibrated fog</option>
+      <option value="S10">10 m · Conventional fog</option>
+      <option value="S20">20 m · Conventional fog</option>
+      <option value="S40">40 m · Conventional fog</option>
+    </select>
+  </header>
+  <div class="board">
+    <div class="legend">
+      <span class="original">Original policy</span>
+      <span class="layer">Safety layer</span>
+      <span id="limit" class="limit"></span>
+    </div>
+    <svg id="curves" role="img" aria-label="Recorded speed over time"></svg>
+    <div class="pair">
+      <select id="street" aria-label="Street and seed to highlight"></select>
+      <div id="readout" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="toolbar">
+    <label for="cursor">Time <output id="second"></output></label>
+    <input id="cursor" type="range" min="0" max="119" step="1" value="65">
+  </div>
+  <div class="two" id="counts"></div>
+  <details open><summary>How to read the speed traces</summary>
+  <p>Each condition pairs two seeds on each of nine nuScenes streets. Select a street to highlight both runs. The curves end at the last recorded sample. The shaded interval marks the 4–8 s window used to test mean speed.</p>
+  <p>A needless stop means the vehicle slows below 0.5 m/s. Excessive speed means the window average exceeds the dashed threshold. Leaving the route or hitting the scenery counts as a lateral failure. A run can have more than one outcome.</p>
+  </details>
+</section>
+<section id="fog-view" hidden>
+  <header><h1>Sight distance in a fog chamber</h1>
+    <select id="light" aria-label="Lighting condition"></select>
+  </header>
+  <div class="board">
+    <div class="legend">
+      <span class="conventional">Conventional fog</span>
+      <span class="layer">Calibrated fog</span>
+      <span class="band">Within 0.8–1.25×</span>
+    </div>
+    <svg id="ratios" role="img" aria-label="Ratios of simulated to real sight distance under the selected lighting"></svg>
+    <p>Simulated sight distance / real sight distance</p>
+  </div>
+  <h2>Across all 17 tests</h2>
+  <div class="two" id="overall"></div>
+  <details open><summary>What the ratios mean</summary>
+  <p>Each row compares a model in simulated and real fog under the same lighting. A ratio of 1 means that both give the same sight distance. A ratio below 1 means the model sees less far in the simulation. The axis is logarithmic.</p>
+  <p>REHEARSE supplies both lamp settings. The Gruber benchmark supplies daylight scenes. The arrows mark upper bounds where detection rates reached at most 10%. The median error treats a twofold overestimate and a twofold underestimate equally.</p>
+  </details>
+</section>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="505" viewBox="0 0 1200 505" role="img" aria-labelledby="t d">
+<title id="t">Sight distance in simulated and real fog</title><desc id="d">Each pair connects measurements by one observer in the same lighting. The shaded band spans ratios from 0.8 to 1.25.</desc>
+<g font-family="Arial,Helvetica,sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="1.00" y="1.00" width="1198.00" height="503.00" fill="#fff" rx="20" stroke="#dde7ea" stroke-width="2"/>
+<text x="40.00" y="55.00" font-size="34" fill="#102c3c" font-weight="bold" text-anchor="start">Sight distance in simulated and real fog</text>
+<rect x="40.00" y="84.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<text x="68.00" y="99.00" font-size="22" fill="#b45321" font-weight="bold" text-anchor="start">Conventional   55% error   ·   3/17</text>
+<circle cx="461.00" cy="91.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+<text x="482.00" y="99.00" font-size="22" fill="#087c6d" font-weight="bold" text-anchor="start">Calibrated   27% error   ·   8/17</text>
+<rect x="875.00" y="81.00" width="30.00" height="20.00" fill="#d1e7e9" rx="3" stroke="none" stroke-width="2"/>
+<text x="917.00" y="99.00" font-size="22" fill="#455f70" font-weight="normal" text-anchor="start">Within 0.8–1.25×</text>
+<text x="206.00" y="158.00" font-size="24" fill="#102c3c" font-weight="bold" text-anchor="middle">Camera-side lamps</text>
+<rect x="205.55" y="181.00" width="68.02" height="214.00" fill="#d1e7e9" rx="0" stroke="none" stroke-width="2"/>
+<path d="M239.56 181.00L239.56 395.00" stroke="#62848f" stroke-width="1.8" stroke-dasharray="4 4"/>
+<g><title>internvl3_see</title>
+<path d="M338.64 200.00L301.97 200.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="331.64" y="193.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="301.97" cy="200.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>A2_say</title>
+<path d="M328.89 235.00L265.76 235.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="321.89" y="228.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="265.76" cy="235.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>cosmosr2_see</title>
+<path d="M322.14 270.00L70.07 270.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="315.14" y="263.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<path d="M56.07 270.00L70.07 270.00" stroke="#087c6d" stroke-width="2" stroke-dasharray="none"/>
+<path d="M58.07 264l-6 6 6 6" stroke="#087c6d" fill="none" stroke-width="2.5"><title>Upper bound</title></path>
+<circle cx="70.07" cy="270.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>qwen3vl8b_see</title>
+<path d="M316.77 305.00L61.74 305.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="309.77" y="298.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<path d="M47.74 305.00L61.74 305.00" stroke="#087c6d" stroke-width="2" stroke-dasharray="none"/>
+<path d="M49.74 299l-6 6 6 6" stroke="#087c6d" fill="none" stroke-width="2.5"><title>Upper bound</title></path>
+<circle cx="61.74" cy="305.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>ftd_see</title>
+<path d="M256.17 340.00L211.99 340.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="249.17" y="333.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="211.99" cy="340.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>ft_see</title>
+<path d="M250.56 375.00L203.47 375.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="243.56" y="368.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="203.47" cy="375.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<path d="M40.00 395.00L373.00 395.00" stroke="#7a919d" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="56.06" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">0.3</text>
+<text x="133.92" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">0.5</text>
+<text x="239.56" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">1</text>
+<text x="345.21" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">2</text>
+<text x="599.00" y="158.00" font-size="24" fill="#102c3c" font-weight="bold" text-anchor="middle">Street lamps</text>
+<rect x="598.55" y="181.00" width="68.02" height="214.00" fill="#d1e7e9" rx="0" stroke="none" stroke-width="2"/>
+<path d="M632.56 181.00L632.56 395.00" stroke="#62848f" stroke-width="1.8" stroke-dasharray="4 4"/>
+<g><title>A2_say</title>
+<path d="M742.68 200.00L666.57 200.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="735.68" y="193.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="666.57" cy="200.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>qwen3vl8b_see</title>
+<path d="M724.39 235.00L629.48 235.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="717.39" y="228.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="629.48" cy="235.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>internvl3_see</title>
+<path d="M704.98 270.00L666.26 270.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="697.98" y="263.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="666.26" cy="270.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>ftd_see</title>
+<path d="M681.73 305.00L592.03 305.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="674.73" y="298.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="592.03" cy="305.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>ft_see</title>
+<path d="M675.67 340.00L587.97 340.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="668.67" y="333.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="587.97" cy="340.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>cosmosr2_see</title>
+<path d="M657.27 375.00L562.36 375.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="650.27" y="368.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="562.36" cy="375.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<path d="M433.00 395.00L766.00 395.00" stroke="#7a919d" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="449.06" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">0.3</text>
+<text x="526.92" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">0.5</text>
+<text x="632.56" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">1</text>
+<text x="738.21" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">2</text>
+<text x="992.00" y="158.00" font-size="24" fill="#102c3c" font-weight="bold" text-anchor="middle">Daylight</text>
+<rect x="991.55" y="181.00" width="68.02" height="214.00" fill="#d1e7e9" rx="0" stroke="none" stroke-width="2"/>
+<path d="M1025.56 181.00L1025.56 395.00" stroke="#62848f" stroke-width="1.8" stroke-dasharray="4 4"/>
+<g><title>internvl3_see</title>
+<path d="M1101.89 200.00L1042.06 200.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="1094.89" y="193.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="1042.06" cy="200.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>qwen3vl8b_see</title>
+<path d="M1092.74 235.00L1009.94 235.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="1085.74" y="228.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="1009.94" cy="235.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>llava16_see</title>
+<path d="M1078.51 270.00L1058.97 270.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="1071.51" y="263.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="1058.97" cy="270.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>ftd_see</title>
+<path d="M1069.32 305.00L977.90 305.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="1062.32" y="298.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="977.90" cy="305.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<g><title>ft_see</title>
+<path d="M1063.45 340.00L980.36 340.00" stroke="#95a9b5" stroke-width="2.6" stroke-dasharray="none"/>
+<rect x="1056.45" y="333.00" width="14.00" height="14.00" fill="#b45321" rx="1" stroke="white" stroke-width="2"/>
+<circle cx="980.36" cy="340.00" r="8" fill="#087c6d" stroke="white" stroke-width="1.6"/>
+</g>
+<path d="M826.00 395.00L1159.00 395.00" stroke="#7a919d" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="842.06" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">0.3</text>
+<text x="919.92" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">0.5</text>
+<text x="1025.56" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">1</text>
+<text x="1131.21" y="426.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">2</text>
+<text x="600.00" y="480.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="middle">Simulated sight distance  /  real sight distance</text>
+</g></svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="451" viewBox="0 0 1200 451" role="img" aria-labelledby="t d">
+<title id="t">Driving failures on empty streets and near a stopped car</title><desc id="d">Alpamayo 1.5 on nuScenes. Each bar starts at zero and spans the fraction of runs with this outcome.</desc>
+<g font-family="Arial,Helvetica,sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="1.00" y="1.00" width="1198.00" height="449.00" fill="#fff" rx="20" stroke="#dde7ea" stroke-width="2"/>
+<text x="40.00" y="55.00" font-size="34" fill="#102c3c" font-weight="bold" text-anchor="start">Driving failures on empty streets and near a stopped car</text>
+<text x="40.00" y="92.00" font-size="23" fill="#455f70" font-weight="normal" text-anchor="start">Alpamayo 1.5   /   nuScenes   /   Held-out seeds</text>
+<text x="1157.00" y="92.00" font-size="22" fill="#455f70" font-weight="normal" text-anchor="end">Runs with failure  /  runs tested</text>
+<path d="M38.00 117.00L1162.00 117.00" stroke="#dde7ea" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="40.00" y="159.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="start">Configuration</text>
+<text x="364.00" y="159.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="middle">Needless stop</text>
+<text x="585.00" y="159.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="middle">Too fast</text>
+<text x="806.00" y="159.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="middle">Lateral failure</text>
+<text x="1027.00" y="159.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="middle">Collision</text>
+<text x="40.00" y="225.00" font-size="23" fill="#436288" font-weight="bold" text-anchor="start">Original policy</text>
+<rect x="269.00" y="209.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="269.00" y="209.00" width="66.00" height="16.00" fill="#436288" rx="2" stroke="none" stroke-width="2"/>
+<text x="458.00" y="225.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">55/90</text>
+<rect x="490.00" y="209.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="490.00" y="209.00" width="30.00" height="16.00" fill="#436288" rx="2" stroke="none" stroke-width="2"/>
+<text x="679.00" y="225.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">25/90</text>
+<rect x="711.00" y="209.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="711.00" y="209.00" width="15.60" height="16.00" fill="#436288" rx="2" stroke="none" stroke-width="2"/>
+<text x="900.00" y="225.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">13/90</text>
+<rect x="932.00" y="209.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="932.00" y="209.00" width="33.75" height="16.00" fill="#436288" rx="2" stroke="none" stroke-width="2"/>
+<text x="1121.00" y="225.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">25/80</text>
+<text x="40.00" y="298.00" font-size="23" fill="#b45321" font-weight="bold" text-anchor="start">Policy + observer</text>
+<rect x="269.00" y="282.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="269.00" y="282.00" width="69.60" height="16.00" fill="#b45321" rx="2" stroke="none" stroke-width="2"/>
+<text x="458.00" y="298.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">58/90</text>
+<rect x="490.00" y="282.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="490.00" y="282.00" width="28.80" height="16.00" fill="#b45321" rx="2" stroke="none" stroke-width="2"/>
+<text x="679.00" y="298.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">24/90</text>
+<rect x="711.00" y="282.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="711.00" y="282.00" width="14.40" height="16.00" fill="#b45321" rx="2" stroke="none" stroke-width="2"/>
+<text x="900.00" y="298.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">12/90</text>
+<rect x="932.00" y="282.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="932.00" y="282.00" width="14.85" height="16.00" fill="#b45321" rx="2" stroke="none" stroke-width="2"/>
+<text x="1121.00" y="298.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">11/80</text>
+<rect x="20.00" y="329.00" width="1160.00" height="68.00" fill="#eaf8f5" rx="11" stroke="none" stroke-width="2"/>
+<text x="40.00" y="371.00" font-size="23" fill="#087c6d" font-weight="bold" text-anchor="start">Safety layer</text>
+<rect x="269.00" y="355.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="269.00" y="355.00" width="1.20" height="16.00" fill="#087c6d" rx="2" stroke="none" stroke-width="2"/>
+<text x="458.00" y="371.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">1/90</text>
+<rect x="490.00" y="355.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<text x="679.00" y="371.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">0/90</text>
+<rect x="711.00" y="355.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<rect x="711.00" y="355.00" width="28.80" height="16.00" fill="#087c6d" rx="2" stroke="none" stroke-width="2"/>
+<text x="900.00" y="371.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">24/90</text>
+<rect x="932.00" y="355.00" width="108.00" height="16.00" fill="#e1e9ef" rx="4" stroke="none" stroke-width="2"/>
+<text x="1121.00" y="371.00" font-size="23" fill="#102c3c" font-weight="bold" text-anchor="end">0/80</text>
+<text x="586.00" y="427.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">Empty streets</text>
+<text x="1027.00" y="427.00" font-size="21" fill="#455f70" font-weight="normal" text-anchor="middle">Stopped car</text>
+<path d="M915.00 131.00L915.00 433.00" stroke="#dde7ea" stroke-width="1.5" stroke-dasharray="none"/>
+</g></svg>

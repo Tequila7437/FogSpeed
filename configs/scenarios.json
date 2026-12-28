@@ -1,0 +1,1598 @@
+{
+  "021-nl-9be27e5a": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "021",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "021-st-6b16068a": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        -0.304,
+        48.462,
+        0.12,
+        0.0101,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "021",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "021-st-6fd878b5": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -0.443,
+        63.461,
+        0.12,
+        0.0014,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "021",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "028-nl-678e330e": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "028",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "028-st-a298cf4c": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.19,
+        63.463,
+        0.12,
+        0.0008,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "028",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "028-st-a540697d": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.183,
+        48.463,
+        0.12,
+        -0.0014,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "028",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "033-nl-de49f20e": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "033",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "033-st-4a815be3": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        2.456,
+        48.382,
+        0.12,
+        -0.0799,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "033",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "033-st-e28a04f9": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g58_v10_m0",
+    "plan_list": [
+      [
+        3.511,
+        61.339,
+        0.12,
+        -0.0775,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "033",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "034-nl-0e16e27c": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "034",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "034-st-6cf2327f": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        3.34,
+        48.338,
+        0.12,
+        -0.0769,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "034",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "034-st-77dda2d2": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g58_v10_m0",
+    "plan_list": [
+      [
+        4.289,
+        61.303,
+        0.12,
+        -0.0722,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "034",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "038-nl-64177820": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "038",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "038-st-0d42c93c": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        -1.018,
+        48.45,
+        0.12,
+        0.0302,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "038",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "038-st-e40b39e3": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -1.408,
+        63.445,
+        0.12,
+        0.0174,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "038",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "044-nl-3c99854b": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "044",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "044-st-915da6bf": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -0.058,
+        63.463,
+        0.12,
+        0.008,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "044",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "044-st-d1af1437": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.065,
+        48.464,
+        0.12,
+        0.0059,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "044",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "053-nl-cf8469b7": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "053",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "053-st-8e9447b6": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        -0.163,
+        48.463,
+        0.12,
+        0.0119,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "053",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "053-st-f4db62f9": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -0.423,
+        63.46,
+        0.12,
+        0.0196,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "053",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "090-nl-92ef42b3": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "090",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "090-st-40792cb9": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        -0.756,
+        48.457,
+        0.12,
+        0.0231,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "090",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "090-st-787b2fb3": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -1.116,
+        63.452,
+        0.12,
+        0.0223,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "090",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "095-nl-e9196349": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "095",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "095-st-0c51f653": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.135,
+        48.464,
+        0.12,
+        -0.0013,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "095",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "095-st-6a211ef1": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.138,
+        63.464,
+        0.12,
+        -0.0004,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "095",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "113-nl-c102e914": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "113",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "113-st-2c19c63e": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.317,
+        48.462,
+        0.12,
+        -0.0031,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "113",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "113-st-8db31b09": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.34,
+        63.462,
+        0.12,
+        -0.001,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "113",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "124-nl-702b3dbb": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "124",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "124-st-b254c311": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -0.335,
+        63.463,
+        0.12,
+        0.0062,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "124",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "124-st-c8dcb7e3": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        -0.224,
+        48.463,
+        0.12,
+        0.0068,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "124",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0051-nl-75281ba2": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0051",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0051-st-47970194": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.174,
+        48.358,
+        -0.3,
+        0.0553,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0051",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0051-st-5d375f5a": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -0.93,
+        63.316,
+        -0.3,
+        0.0845,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0051",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0062-nl-f425476e": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0062",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0062-st-0d16eaaf": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        1.196,
+        63.392,
+        -0.3,
+        -0.0253,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0062",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0062-st-a57fad41": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.889,
+        48.396,
+        -0.3,
+        -0.0122,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0062",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0071-nl-3fecbcc1": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0071",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0071-st-3a63ecb3": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -1.568,
+        62.627,
+        -0.3,
+        0.2848,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0071",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0071-st-d0033001": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        1.23,
+        47.916,
+        -0.3,
+        0.0959,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0071",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0138-nl-e88d95cf": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0138",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0138-st-230c1091": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        1.329,
+        48.391,
+        -0.3,
+        0.014,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0138",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0138-st-6c934407": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.501,
+        63.364,
+        -0.3,
+        0.0836,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0138",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0166-nl-f69bffd8": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0166",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0166-st-13fcdd3e": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.151,
+        63.433,
+        -0.3,
+        -0.0147,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0166",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0166-st-e995e7eb": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.155,
+        48.455,
+        -0.3,
+        0.0124,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0166",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0167-nl-2137adc0": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0167",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0167-st-0b970869": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        -0.697,
+        63.456,
+        -0.3,
+        0.0126,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0167",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0167-st-2cab1ab4": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        -0.633,
+        48.456,
+        -0.3,
+        0.0024,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0167",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0254-nl-c5bb2019": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0254",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0254-st-2433a88f": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.563,
+        48.383,
+        -0.3,
+        -0.0108,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0254",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0254-st-86e73e6f": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.626,
+        63.373,
+        -0.3,
+        -0.0213,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0254",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0411-nl-ae884e4d": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0411",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0411-st-06abbfcf": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.268,
+        48.453,
+        -0.3,
+        0.0034,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0411",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0411-st-7ce5ef27": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.213,
+        63.441,
+        -0.3,
+        0.0229,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0411",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0418-nl-4115a79d": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0418",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0418-st-855d9426": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.943,
+        48.451,
+        -0.3,
+        -0.0216,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0418",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0418-st-8bb2066d": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        1.246,
+        63.448,
+        -0.3,
+        -0.0058,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0418",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0661-nl-1549bf6c": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "nolead_v10",
+    "plan_list": [],
+    "scene_name": "scene-0661",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0661-st-a7c6d218": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g45_v10_m0",
+    "plan_list": [
+      [
+        0.673,
+        48.42,
+        -0.3,
+        0.0044,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0661",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  },
+  "scene-0661-st-e5bb9d0e": {
+    "iteration": 30000,
+    "load_HD_map": false,
+    "mode": "lead_g60_v10_m0",
+    "plan_list": [
+      [
+        0.128,
+        63.362,
+        -0.3,
+        0.0702,
+        0.0,
+        "2024_07_05_16_13_43",
+        "ConstantPlanner",
+        {}
+      ]
+    ],
+    "scene_name": "scene-0661",
+    "start_ab": [
+      0.0,
+      0.0
+    ],
+    "start_euler": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "start_steer": 0,
+    "start_velo": 10.0
+  }
+}

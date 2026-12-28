@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 648" id="replay" role="img" aria-labelledby="title descr">
+<title id="title">FogSpeed paired driving replay</title>
+<desc id="descr">Two policies approach the same stopped car. Horizontal spacing encodes measured clearance. Each lane shows speed, clearance and the distance needed to brake at the first observer report.</desc>
+<defs>
+  <linearGradient id="night" x2="0.94" y2="0.4">
+    <stop stop-color="#071928"/><stop offset="1" stop-color="#102b3a"/>
+  </linearGradient>
+  <linearGradient id="asphalt" x2="0" y2="1">
+    <stop stop-color="#253f4f"/><stop offset=".43" stop-color="#344c59"/><stop offset="1" stop-color="#243d4c"/>
+  </linearGradient>
+  <linearGradient id="mist">
+    <stop stop-color="#acc4d0" stop-opacity="0"/><stop offset=".72" stop-color="#bcd0d8" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#e4eff3" stop-opacity=".53"/>
+  </linearGradient>
+  <linearGradient id="headlight">
+    <stop stop-color="#fff8d7" stop-opacity=".72"/><stop offset=".44" stop-color="#fff8d7" stop-opacity=".21"/>
+    <stop offset="1" stop-color="#fffffe" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="glass" x2="0" y2="1">
+    <stop stop-color="#5f7d87"/><stop offset=".28" stop-color="#233e4a"/><stop offset=".72" stop-color="#081a27"/><stop offset="1" stop-color="#395b64"/>
+  </linearGradient>
+  <linearGradient id="shell" x2=".16" y2="1">
+    <stop stop-color="#ffffff" stop-opacity=".64"/><stop offset=".3" stop-color="#ffffff" stop-opacity=".08"/>
+    <stop offset=".65" stop-color="#010b18" stop-opacity=".02"/><stop offset="1" stop-color="#051221" stop-opacity=".47"/>
+  </linearGradient>
+  <radialGradient id="lamp"><stop stop-color="#ff442d" stop-opacity="1"/><stop offset="1" stop-color="#ff583d" stop-opacity="0"/></radialGradient>
+  <pattern id="dash" width="85" height="120" patternUnits="userSpaceOnUse">
+    <path d="M0 16 h45 M0 105 h45" stroke="#e7f2f6" stroke-width="3" opacity=".56" />
+    <path d="M0 3h9 M0 118h9" stroke="#a2b5c1" stroke-width="2" opacity=".5"/>
+  </pattern>
+  <pattern id="ribs" width="24" height="12" patternUnits="userSpaceOnUse">
+    <path d="M0 0h5l-4 12h-5z" fill="#eef6ff" opacity=".26"/>
+  </pattern>
+  <clipPath id="lane"><rect width="1120" height="120" rx="13"/></clipPath>
+  <g id="car">
+    <rect x="-76" y="-17" width="78" height="41" rx="12" fill="#05121b" opacity=".56"/>
+    <path d="M-67-18H-53 M-23-18H-10 M-67 18H-53 M-23 18H-10" stroke="#09131d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-26-17l-3-5q-2-2-3 1l1 5 M-26 17l-3 5q-2 2-3-1l1-5" fill="currentColor"/>
+    <rect x="-75" y="-19" width="75" height="38" rx="11" fill="currentColor" stroke="#081923" stroke-width="1.5"/>
+    <rect x="-75" y="-19" width="75" height="38" rx="11" fill="url(#shell)"/>
+    <path d="M-64-11Q-45-18-25-14L-17-11Q-14 0-17 11L-25 14Q-45 18-64 11Z" fill="url(#glass)" stroke="#203b45" stroke-width="1.1"/>
+    <rect x="-54" y="-12" width="25" height="24" rx="4" fill="currentColor"/>
+    <rect x="-54" y="-12" width="25" height="24" rx="4" fill="url(#shell)"/>
+    <path d="M-16-12L-6-11M-16 12L-6 11M-50-10H-34" stroke="white" opacity=".5" stroke-width="1.4"/>
+    <path d="M-2-6l-1-6-4-3M-2 6l-1 6-4 3" stroke="#fffce2" fill="none" stroke-width="3"/>
+    <path d="M-73-7v-5l3-3M-73 7v5l3 3" stroke="#ff3e31" fill="none" stroke-width="3.5"/>
+  </g>
+  <g id="lights"><ellipse cx="-75" cy="-10" rx="19" ry="12" fill="url(#lamp)"/><ellipse cx="-75" cy="10" rx="19" ry="12" fill="url(#lamp)"/></g>
+  <g id="road">
+    <g clip-path="url(#lane)">
+      <rect width="1120" height="120" fill="url(#asphalt)"/>
+      <path d="M0 0H1120M0 120H1120" stroke="#172b36" stroke-width="17"/>
+      <path d="M0 9H1120M0 111H1120" stroke="#cbdae0" stroke-width="1.5" opacity=".5"/>
+      <rect width="1120" height="120" fill="url(#dash)"/>
+      <rect width="1120" height="120" fill="url(#mist)"/>
+      <rect width="1120" height="9" fill="url(#ribs)"/>
+      <rect width="1120" y="111" height="9" fill="url(#ribs)"/>
+      <path d="M991 16V104" stroke="white" stroke-dasharray="4 6" stroke-width="1.5" opacity=".72"/>
+      <use href="#car" x="1066" y="60" color="#d9e5ea"/>
+      <use href="#lights" x="1066" y="60"/>
+    </g>
+  </g>
+  <g id="vehicle">
+    <path d="M-2-13L155-50V22L-2-7 M-2 13L155 50V-22L-2 7" fill="url(#headlight)"/>
+    <use href="#car"/>
+  </g>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect id="bg" width="1200" height="648" fill="url(#night)" rx="22"/>
+<g id="icon" transform="translate(38 21)">
+  <path d="M1 39L22 1H28L15 39Z" fill="#42e1bf"/>
+  <path d="M49 39L33 1H30L36 39Z" fill="#94fae1"/>
+  <path d="M3 8H47M0 17H53M0 26H57" stroke="#c9fdf3" stroke-width="2.3" stroke-linecap="round"/>
+</g>
+<text x="110" y="57" fill="#fff" font-weight="700" font-size="43" letter-spacing="-1.4">Fog<tspan fill="#51e5c6">Speed</tspan></text>
+<text id="model" x="352" y="53" font-size="24" fill="#cfdee6">Alpamayo 1.5</text>
+<circle id="separator" cx="537" cy="45" r="3" fill="#7894a5"/>
+<text x="562" y="53" font-size="24" fill="#cfdee6" id="weather"/>
+<text x="1160" y="56" text-anchor="end" font-weight="700" font-size="33" fill="white" id="time"/>
+<g id="bar">
+  <rect x="40" y="81" width="1120" height="4" rx="2" fill="#315161"/>
+  <rect x="40" y="81" width="0" height="4" rx="2" fill="#73e3cd" id="progress"/>
+</g>
+<!--PANELS-->
+</g>
+</svg>

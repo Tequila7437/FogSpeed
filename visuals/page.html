@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare two ways of approaching a stopped car in fog. Replay 80 paired simulations of Alpamayo 1.5 on ten streets.">
+<link rel="icon" href="data:,">
+<title>FogSpeed · Driving in fog</title>
+<style>
+*{box-sizing:border-box}
+body{background:#eaf0f2;color:#132c3a;font:17px/1.5 Arial,Helvetica,sans-serif;margin:0}
+main{max-width:1110px;padding:24px;margin:auto}
+header,.toolbar,.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;margin:0 0 15px}
+h1{font-size:clamp(23px,3vw,32px);margin:0;letter-spacing:-.8px}
+#replay{display:block;width:100%;height:auto}
+select,button{font:inherit;padding:8px 13px;border-radius:8px;max-width:100%;border:1px solid #73919e;background:white;color:inherit;cursor:pointer}
+button:hover{background:#dfe9ed}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #157ea5;outline-offset:3px}
+#play{background:#086854;color:white;min-width:96px}
+#timeline{accent-color:#086854;flex:1;min-width:110px;height:38px;cursor:ew-resize}
+.toolbar{margin:16px 0}
+#summary{font-weight:bold}
+button:disabled{opacity:.58;cursor:default}
+.actions span{font-weight:600}
+#case{font-size:16px}
+#record{margin:0 0 12px;color:#455f70;font-variant-numeric:tabular-nums}
+details{border-top:1px solid #adbfca;padding:16px 0}
+summary{cursor:pointer;color:#086854;font-weight:700}
+a{color:#096351}
+@media(max-width:740px){
+  main{padding:12px;max-width:570px}body{font-size:15px}
+  #case{width:100%;padding:8px 4px;font-size:14px}
+  .toolbar,.actions{gap:7px}.actions span{width:100%}button{padding:8px}#play{min-width:57px}
+  #bg{width:760px;height:862px}
+  #model,#separator,.divider{display:none}
+  #weather{transform:translate(-524px,58px);font-size:31px}
+  #time{transform:translateX(-444px);font-size:39px}
+  #bar{transform:translate(16px,56px) scale(.61,1)}
+  #observer{transform:translate(38px,172px)}
+  #layer{transform:translate(38px,525px)}
+  [data-k="state"]{transform:translateX(-436px);font-size:26px}
+  .strip{transform:translateY(47px) scale(.61)}
+  .spark{transform:translate(427px,141px) scale(1.10)}
+  #observer g[font-size="21"],#layer g[font-size="21"]{font-size:25px;transform:translateY(-34px)}
+  #observer g[font-size="30"],#layer g[font-size="30"]{font-size:35px;transform:translateY(-30px)}
+  [data-k="metric"]{transform:translate(-432px,91px)}
+  [data-k="braking"]{font-size:32px;transform:translate(-432px,63px)}
+}
+/*LABCSS*/
+</style>
+<main>
+<nav aria-label="Experiments">
+<a href="#braking">Stopped car</a>
+<a href="#speed">Empty streets</a>
+<a href="#calibration">Fog chamber</a>
+<a class="source" href="https://github.com/Tequila7437/FogSpeed" aria-label="View code and results on GitHub">GitHub ↗</a>
+</nav>
+<section id="paired-view">
+<header><h1>80 paired drives in fog</h1>
+<select id="case" aria-label="Street, visibility, fog model and seed"></select></header>
+<div class="figure"><!--REPLAY--></div>
+<div class="toolbar">
+<button id="play">Play</button><button id="restart">Reset</button>
+<input type="range" id="timeline" aria-label="Time" min="0" step="1" value="0">
+</div>
+<div class="actions"><span>Jump to first report</span>
+<button id="observer-jump">Policy + observer</button>
+<button id="layer-jump">Safety layer</button>
+</div>
+<p id="summary" aria-live="polite"></p>
+<p id="record"></p>
+<details open><summary>How to read the replay</summary>
+<p>Alpamayo 1.5 starts both runs at 10 m/s on the same reconstructed nuScenes street. Both configurations use a three-camera observer at 10 Hz. A first report marks the first time the observer triggers braking. The layer also adjusts speed before that report. Each line on the right traces speed against time.</p>
+<p>The gap is the shortest distance between vehicle outlines. The diagram shows this gap along a straight track and omits lateral motion. Each lane holds its last recorded state when its run ends. The first-report button is disabled when the observer never reported the car.</p>
+<p>At the first report, compare the gap with the distance needed to brake immediately at 3 m/s². This calculation excludes reaction time. Later frames retain that comparison. Speed and gap on the left continue to update every 0.1 s.</p>
+</details>
+</section>
+<!--LAB-->
+</main>
+<script type="application/json" id="examples"><!--RECORDS--></script>
+<script type="application/json" id="measurements"><!--DATA--></script>
+<script>/*SCRIPT*/</script>
+<script>/*LABJS*/</script>
+</html>

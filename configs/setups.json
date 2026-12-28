@@ -1,0 +1,7054 @@
+{
+  "alpamayo-02f9df84": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8f67d4ed",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-0354b0d2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-046d1002": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e8f7db4f",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-04fcf65e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-08341da1",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-05548e71": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-056dea08": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0b917a4",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-067d0895": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-d32cf5e0",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-0a330623": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-0a73955d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-0320c7e8",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-0b5ea73a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-0e21833b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-0e8e98a8": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e8f7db4f",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-0f024777": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-da2887aa",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-0f1cc669": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-b31c4a6d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-103a5c92": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-366b7054",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-10750e2c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-98b6ff7d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-1097f3db": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-be2fdaf6",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-10b421f9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-1109fa6a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d02904cf",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-12064766": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d917a8f2",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-12942157": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-eafbd734",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-12c10fdc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-12eaafb3": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-144b715f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d3dd3c5e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-169e8fda": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-baf80a84",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-17f72b7b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-1bf1e671": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-1c741478": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-1fe2dacc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-3e6a765f",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-20fe54ad": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-21cf542d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8050bb86",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-21da95b3": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-b45f6203",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-21ed144a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-2add22a9",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-225383b0": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d4aad728",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-22698a17": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-edf629fd",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-266383ff": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-defd2de8",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-28fe922a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6263865f",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-29e2ce0d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-20b0e7fe",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-2bedd747": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a26beb03",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-2e3f80d4": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-98b6ff7d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-30e924f2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-7256370e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-31b59529": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-96c6eb47",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-323ca450": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-a707f06a",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-32b479b2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e9438a46",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-331cc81e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0f91d36",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-33bba0ce": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-350cb93b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a26beb03",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-352752c2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-36845648": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-53354b6a",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-36c10e31": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-70db7818",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-3734b84d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-9e49e423",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-37fee53f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-38642e4c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0f91d36",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-3da3cf82": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-3e7593ba": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-97bf8a85",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-3fe7e81a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-24078234",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-41e306a6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-4373d179": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-43c71b5d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-446648fa": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a9f38601",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-4478d3a7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-dba49a28",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-44d7a51e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-9e49e423",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-46d5e7a8": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-d32cf5e0",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-475d7a20": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-defd2de8",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-47a53c00": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-64dea8e2",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-4b6942ce": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-38248689",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-4be095a7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-97bf8a85",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-4d0193ee": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8b7802d5",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-4d5e2064": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-4df698fc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-4e219711": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e8968434",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-4e624056": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-2add22a9",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-5380a51b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-5400cc2f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d9d8324f",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-54eccdbb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6ff5eb28",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-55cc6d77": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-53354b6a",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-564d7210": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-08341da1",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-56b3e0cb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e8968434",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-56fb12c3": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-eafbd734",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-57c3aa87": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d507710a",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-59739f3d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d3887327",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-5b242041": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-5b30988b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-5b53c2bb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-366b7054",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-5bc8f86e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-39a1f495",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-5d09b936": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-2dfa047e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-5d7e6b65": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6b7571d4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-5dbdb137": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6ff5eb28",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-60a1168e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-60ad9fbe": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-dba49a28",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-6259a4bd": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-635ecd8b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-37d5d228",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-65839036": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-4acd79e5",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-658b3f1e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-66207f8e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-65e991db": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-934637ac",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-668f2bba": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-0320c7e8",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-66adbc75": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-674643c5": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-da2887aa",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-68bc218e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6b7571d4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-68c4b6a5": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d507710a",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-69e0a7e1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-6ad4494a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-6bf64008": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-1e31a117",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-6c58c42e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-ec8a53f9",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-6e3aec0a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a282e29c",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-6e3ef297": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-549e50b9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-6fc277df": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-70296210": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-706ec13e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e8968434",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-70bb58b4": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-72047ae6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-39a1f495",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-726494a7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-082bbbb0",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-72f4f75e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-249717e6",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-75854e7c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-759ef604": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-3e6a765f",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-75e74946": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-119a4fa0",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-7636b3f4": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6b7571d4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-77774a20": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-0b01482a",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-78996700": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-78f99336": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6d18f1db",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-79092d0a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6d18f1db",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-7ba96683": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-ddad036b",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-7bd7caec": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-2add22a9",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-7d1d0c1b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-b31c4a6d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-7e84d57c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-082bbbb0",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-7e8f8333": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-da2887aa",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-80650126": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-80daf666": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-70db7818",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8122f2b4": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-4acd79e5",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-8162e3fc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a26beb03",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8176ec6a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-ae4725e7",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-81c52186": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-81d85df1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6b7571d4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-829a9e08": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-d32cf5e0",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-8715fc5f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-876e6c94": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-87d4a8c7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0f91d36",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-87fe1896": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-88110303": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-366b7054",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-88dfc073": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-07871e22",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-894fa4d6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-89d14fb2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d9d8324f",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-8ae9d895": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8c44970a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a282e29c",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8c5d0448": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-366b7054",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8d348e60": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d3dd3c5e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8d9567ea": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-64dea8e2",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-8e5efda2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-8e64ff27": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-97bf8a85",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-8e976d66": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-8f79ebd9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-64dea8e2",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-90722b57": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-91c57e00": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-9412d7cb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-20b0e7fe",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-963cc5e6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e8968434",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-9676da56": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-24078234",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-96865814": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-70db7818",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-9729f84d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-ddad036b",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-97f04ba6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-082bbbb0",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-9837bd24": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-98e3246b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-98eb60f2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-39a1f495",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-99e5adae": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-100977be",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-9bd9a55e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-2add22a9",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-9c1f5c70": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-549e50b9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-9ddf1319": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8e7abb52",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-a093c820": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0b917a4",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-a163f5c5": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-05bdeca3",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-a39843bf": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-97bf8a85",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-a439ffc2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-3f32dc63",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-a50cf62c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-a57b90d6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-9f959226",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-a8be1828": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-249717e6",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-a901a570": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-a9aa4d6a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-a9f2d0dc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-ab3eca22": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-3f32dc63",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-acabed1a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-80f2efd3",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-acd3e213": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-bd0957f4",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-ad24571b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-ae03f06f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8e7abb52",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-ae3295ac": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-bd0957f4",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-aeda34ec": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-9f959226",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-aef8fa1a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0b917a4",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-afe72527": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-119a4fa0",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-b098dfbe": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-4eb9ee31",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-b221dac7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-1e31a117",
+    "server": "alpamayo_srv_r5e20.py"
+  },
+  "alpamayo-b273b44a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-b2d1540a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-b42d2ab5": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-da2887aa",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-b43cf60e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-b31c4a6d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-b44317d6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-e9ee9f1e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-b4700358": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-b52d9a59": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-b5b66143": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d3dd3c5e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-b6d9a899": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-da2887aa",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-b7792723": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-b31c4a6d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-b97fc5b2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "cap-9e2426bf",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-bc366d46": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-bc3bfe9e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-bc8f7c8b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-bcd852da": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d02904cf",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-bd3b1d52": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-07871e22",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-bd5059db": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-bde46c5e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-24078234",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-bfb4e94b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-dba49a28",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-c0249387": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6da004bb",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-c05af6e9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-e9438a46",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-c1edfa03": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-9e49e423",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-c3a01ff6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-e9ee9f1e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-c3c991be": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-c48a884f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-48c8047b",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-c5de604e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-c80921f5": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-cbd26128": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-cc6818ab": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-48c8047b",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-cc7c6900": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8f67d4ed",
+    "server": "alpamayo_srv_r5e25f.py"
+  },
+  "alpamayo-cdb85a2b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-ce3acb67": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-cf1a600f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-d917a8f2",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-d1046681": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-0185d752",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-d10b29a9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8050bb86",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-d1f0bf8e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-3f32dc63",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-d20a6cf8": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-d24e0999": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-d559d76f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-d5668a41": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-48c8047b",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-d57e0f12": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-2dfa047e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-d60acd01": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-5e9eec72",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-d6157b1d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-0b01482a",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-d7157c35": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-d32cf5e0",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-d715a2dc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-082bbbb0",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-d7b1594e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-d9736400": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-dc513ca0": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-934637ac",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-dce97a0a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-dd00d8b5": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-39a1f495",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-dd14c1df": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-de6ce964": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-df0bcc41": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-96c6eb47",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e0709b13": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e1100d74": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-4eb9ee31",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e1632841": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e273aefc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-80ce79e9",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-e33a89f6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-5aaed39a",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e3751104": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-3f32dc63",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e495749d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e25",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-ec8a53f9",
+    "server": "alpamayo_srv_r5e25.py"
+  },
+  "alpamayo-e4d585eb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-a9ad1142",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-e560118d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-e635d226": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-a26beb03",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-e891442d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-8e7abb52",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-ea1fa294": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-e32f6d68",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-eb760a84": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "oracle",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-ecb8aebd": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-d9a8b8bb",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-edd43cfa": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-7256370e",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-ee4ddbb4": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "clamp-97bf8a85",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-efe80b49": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-6ff5eb28",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-f0bf2ac4": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-98b6ff7d",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-f2145f84": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-f472beaa": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-f4abcac0": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-05bdeca3",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-f69eb6e2": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-249717e6",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-f7de1b2f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-8bb5fcf3",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-fbd3b76c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "capclamp-c0b917a4",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-fc36bac9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "e6",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_r4e6.py",
+    "request": "orig-b750c9b4",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-fc7662e3": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "dcp",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p20",
+    "driver": "cl_fog_p01.py",
+    "request": "orig-93012f3e",
+    "server": "alpamayo_srv_p20.py"
+  },
+  "alpamayo-feccf762": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-0320c7e8",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-fed4b62b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_r5e29",
+    "driver": "cl_fog_p01.py",
+    "request": "origobs-6696eddc",
+    "server": "alpamayo_srv_r5e29.py"
+  },
+  "alpamayo-ff224ee7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p48b.py",
+    "request": "gov4-249717e6",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "alpamayo-ff34aa50": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "stop-hold": 2.0
+    },
+    "client": "alpamayo_srv_p46",
+    "driver": "cl_fog_p01.py",
+    "request": "gov4-be2fdaf6",
+    "server": "alpamayo_srv_p46.py"
+  },
+  "ltf-044e3161": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-0e095b77": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-169e4f4c": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-175fc94e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-17ced8c8": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-23a16637": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-23ca445d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-284ee9b1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-3eee14fe": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-4fc3b494": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-51ce2e7e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-57f5800f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-59809b40": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-5ebb5b3c": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-69c31113": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-74261882": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-7c452cf9": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-833ecea5": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-9c71442f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 24.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-9d069e2b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-a03c9e32": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-a2f13857": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-a3bca959": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-a6b4b20a": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-a85d5fb1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-ab6c7f1c": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-b08bc5ca": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-b236e0a1": {
+    "arguments": {
+      "a-env": 1.6855,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 24.0,
+      "obs-gov": 1.9095,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-b2f9752f": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-b580468e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-bb742d9a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-bf254312": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-bf56e24b": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-c0f502c9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-c3e46069": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-c53cc7e9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-ca4b1764": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-cbf4cc92": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-d2d55eb3": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-d3fad9cc": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-d493d5c2": {
+    "arguments": {
+      "a-env": 1.6855,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 24.0,
+      "obs-gov": 1.9095,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-d5b520dc": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 7.2178,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-d8c58852": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-dcbb8175": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-dd8a2257": {
+    "arguments": {
+      "a-env": 1.0,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 18.0,
+      "obs-gov": 4.2234,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-e9a0719b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-e9faf890": {
+    "arguments": {
+      "a-env": 1.6855,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 1.9095,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": false,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "ltf-f5046046": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-f6bc8ffc": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-f9d15c95": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "ltf",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "ltf-fdbb320f": {
+    "arguments": {
+      "a-env": 1.6855,
+      "a-max": 3.0,
+      "bias": 0.2,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "gov-law": "g8",
+      "jpeg": 75,
+      "lead": 0.7,
+      "max-time": 16.0,
+      "obs-gov": 1.9095,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0,
+      "v-rel": 2.3
+    },
+    "client": "ltf_ft",
+    "distilled": true,
+    "driver": "cl_fog_p47.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-063c9e60": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.6855,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 1.9095
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-06cc7d5e": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-0ed42458": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-112430d1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-12378ab8": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 22.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 4.2234
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-2301e026": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-28f8b347": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 7.2178
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-2ba41bcb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-32e59ba6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-35fe8ac9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 32.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.6855,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 1.9095
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-3b62e5b0": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 22.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-3cd011f9": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-43503ffd": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 4.2234
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-4cc616de": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-547754ce": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-5f87ab63": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-6b437b27": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 7.2178
+    },
+    "distilled": true,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-6d67ce80": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-6d8cc7b8": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 22.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 4.2234
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-71d44da1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 32.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-7507f18b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-754d5d59": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 4.2234
+    },
+    "distilled": true,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-7684324b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-7f432e6f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-82ac98f1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-84ceafca": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 7.2178
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-892f049f": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-8ebef8cf": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 4.2234
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-94036ddf": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-9b831b76": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 7.2178
+    },
+    "distilled": true,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-b7a7299b": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 7.2178
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-bca0a8c6": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-c03ee475": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-c47e6cda": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-c67444bb": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 10.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-cd2523c1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-d1fd1339": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-d3d03bc7": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-d76f8bbd": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": true
+  },
+  "uniad-d89b23c1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 22.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-e103d9cd": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-e2c23dd1": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 22.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 4.2234
+    },
+    "distilled": true,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-f00d50f8": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 16.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-f0e2d711": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 0.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-f435018d": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-fa651a63": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_p47",
+    "control": {
+      "a-env": 1.0,
+      "bias": 0.2,
+      "gov": "rgbV",
+      "law": "g8",
+      "lead": 0.7,
+      "v-rel": 2.3,
+      "venv": 7.2178
+    },
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "server": "vqa_srv_p15.py"
+  },
+  "uniad-fe6e5849": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 18.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad",
+    "distilled": false,
+    "driver": "cl_fog_p03.py"
+  },
+  "uniad-ff6f393a": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 0.0,
+      "fog-model": "S",
+      "fog-v": 40.0,
+      "jpeg": 75,
+      "max-time": 12.0,
+      "read-gov": 10.0,
+      "stop-hold": 2.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_mem0",
+    "distilled": false,
+    "driver": "cl_fog_p03.py",
+    "reset": false
+  },
+  "uniad-ffec2150": {
+    "arguments": {
+      "a-max": 3.0,
+      "ctrl": "pp",
+      "dehaze": "none",
+      "dt": 0.1,
+      "fluct": 2.0,
+      "fog-model": "L",
+      "fog-v": 20.0,
+      "jpeg": 75,
+      "max-time": 22.0,
+      "read-gov": 0.0,
+      "stop-hold": 5.0,
+      "v-cap": 0.0
+    },
+    "client": "uniad_ft",
+    "distilled": true,
+    "driver": "cl_fog_p03.py"
+  }
+}

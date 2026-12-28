@@ -1,0 +1,2 @@
+HIST_N, FUT_N, STEP_S = (16, 64, 0.1)
+CAM_INDEX = 1
