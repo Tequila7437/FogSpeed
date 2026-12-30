@@ -91,10 +91,10 @@ python3 -m fogspeed
 | Run the policies with original data and weights | [Experiment setup](guides/EXPERIMENTS.md) · [Data and models](guides/SOURCES.md) |
 | Reproduce the earlier three-policy study | [Version 1.0.0](https://github.com/Tequila7437/FogSpeed/tree/v1.0.0) or `python3 -m fogspeed --archive` |
 
+[Data and model sources](guides/SOURCES.md) · [References](references.bib) · [Data and software terms](NOTICE.md) · [Cite the study](CITATION.cff)
+
 ## Acknowledgments
 
-The China Scholarship Council supported Hongsen Cao through a doctoral scholarship. We thank QMUL Research-IT for supporting [Queen Mary’s Apocrita computing facility](https://doi.org/10.5281/zenodo.438045).
+We thank Cerema and the ROADVIEW team for the REHEARSE fog chamber recordings. We are grateful to the teams behind the Pixel-Accurate Depth Benchmark, Seeing Through Fog, ACDC and the Zenseact Open Dataset for sharing their [fog data](guides/SOURCES.md#real-fog).
 
-We thank the teams behind the Pixel-Accurate Depth Benchmark, REHEARSE, Seeing Through Fog, ACDC, ZOD, nuScenes, NVIDIA PhysicalAI, PandaSet, Waymo Open Dataset, KITTI-360, HUGSIM, NAVSIM, nuPlan and 3DRealCar. We also thank the developers of Alpamayo, UniAD, Latent TransFuser, DrivoR and the perception models used in the study.
-
-[Dataset, model and software credits](guides/SOURCES.md) · [References](references.bib) · [Data and software terms](NOTICE.md) · [Cite the study](CITATION.cff)
+We also thank the teams behind nuScenes, NVIDIA PhysicalAI Autonomous Vehicles, PandaSet, the Waymo Open Dataset, KITTI-360, nuPlan and 3DRealCar for sharing their data, and XDimLab for the [HUGSIM street reconstructions](guides/SOURCES.md#driving-data-and-reconstructions).
