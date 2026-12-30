@@ -233,6 +233,12 @@ def main():
     flog = open(os.path.join(out, "client.log"), "w")
     proc = subprocess.Popen(["bash", a.client, str(a.ad_cuda), out], stdout=flog, stderr=flog)
     try:
+        steering_helper = None
+        if "FOGSPEED_STEERING" in os.environ:
+            import steering
+
+            steering_helper = steering.active()
+            rep["steering"] = os.environ["FOGSPEED_STEERING"]
         obs, info = env.reset()
         done = False
         k = 0
@@ -349,6 +355,8 @@ def main():
                 if a.ctrl == "pp"
                 else traj2control(plan, info["ego_velo"], info["ego_steer"])
             )
+            if steering_helper is not None:
+                acc, sr = steering.control(steering_helper, obs, info, row, plan, acc, sr)
             row.update({"acc": acc, "steer_rate": sr, "plan": np.round(plan, 3).tolist()})
             rep["log"].append(row)
             obs, _, terminated, _, info = env.step({"acc": acc, "steer_rate": sr})

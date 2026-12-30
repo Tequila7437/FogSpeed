@@ -1,0 +1,73 @@
+<section id="overview-view" hidden>
+  <div class="fog-hero">
+    <div class="fog-intro">
+      <h1>Fog<span>Speed</span></h1>
+      <p>When should drivers slow down for a car they cannot yet see?</p>
+    </div>
+    <div class="fog-graphic">
+      <svg viewBox="0 0 640 148" role="img" aria-labelledby="platoon-caption">
+        <title id="platoon-caption">Ten drivers follow an automated vehicle toward a stopped car in fog.</title>
+        <defs>
+          <linearGradient id="fog-bank" x1="0" x2="1">
+            <stop offset="0" stop-color="#c5dae3" stop-opacity="0"/>
+            <stop offset=".57" stop-color="#c5dae3" stop-opacity=".07"/>
+            <stop offset="1" stop-color="#e3f2f6" stop-opacity=".78"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="42" width="636" height="67" rx="7" fill="url(#asphalt)"/>
+        <path d="M4 49H636M4 102H636" stroke="#c3d7dc" stroke-width="1.6" opacity=".63"/>
+        <path d="M5 92H635" stroke="#dae7ee" stroke-dasharray="18 12" stroke-width="1.8" opacity=".62"/>
+        <g id="ten-followers" color="#96c1fa"></g>
+        <path d="M491 67L592 44V90L491 77Z" fill="url(#headlight)"/>
+        <use href="#car" transform="translate(493 71) scale(.46)" color="#51e5c6"/>
+        <use href="#car" transform="translate(610 71) scale(.46)" color="#ffb678"/>
+        <rect x="2" y="42" width="636" height="67" rx="7" fill="url(#fog-bank)"/>
+        <path d="M576 65v3M576 74v3" stroke="#ff7557" stroke-width="3" stroke-linecap="round"/>
+        <g fill="none" stroke-width="1.6">
+          <path d="M22 38v-9h379v9" stroke="#96c1fa"/>
+          <path d="M476 106v12h-69" stroke="#51e5c6"/>
+          <path d="M594 42V22h-22" stroke="#ffb678"/>
+        </g>
+        <g class="road-labels" font-size="20" font-weight="bold" fill="#e9f2f7">
+          <text x="210" y="20" text-anchor="middle">10 followers</text>
+          <text x="438" y="141" text-anchor="middle" fill="#73efda">Automated vehicle</text>
+          <text x="563" y="26" text-anchor="end" fill="#ffcc90">Stopped car</text>
+        </g>
+      </svg>
+      <div><span id="overview-drives"></span> drives <span aria-hidden="true">·</span> 4 driving policies</div>
+    </div>
+  </div>
+  <div class="outcome-head">
+    <h2>Speed advice in fog</h2>
+    <div>
+      <select id="outcome-policy" aria-label="Driving policy for the test vehicle"></select>
+      <select id="outcome-group" aria-label="Fog conditions for the comparison">
+        <option value="main">Main comparison</option>
+        <option value="calibrated">Calibrated fog only</option>
+      </select>
+    </div>
+  </div>
+  <p id="outcome-scope"></p>
+  <div id="outcome-actions" role="group" aria-label="Compare with acting on the first report">
+    <button data-mode="early" aria-pressed="true">At fog entry</button>
+    <button data-mode="capture" aria-pressed="false">At image capture</button>
+    <button data-mode="standard" aria-pressed="false">Standard rule</button>
+    <button data-mode="image" aria-pressed="false">Camera estimate</button>
+  </div>
+  <p id="outcome-method"></p>
+  <div id="outcome-cards" aria-live="polite"></div>
+  <p id="outcome-note"></p>
+  <div class="outcome-path">
+    <a href="#lead">Explore the timing curve <span>→</span></a>
+    <a href="#0732">Replay a stopped-car approach <span>→</span></a>
+    <a href="#traffic">Compare braking strategies <span>→</span></a>
+  </div>
+  <details class="outcome-details">
+    <summary>How we measured risk</summary>
+    <p>FogSpeed uses the available sight distance to choose a speed before the automated vehicle detects a stopped car. It also computes a common advisory speed from the sight distances and reaction times of ten following drivers.</p>
+    <p>The front camera runs at 2 Hz. Each report arrives 0.7 seconds after capture. We keep the automated vehicle’s trajectory fixed and change the desired speeds of the ten drivers behind it. Each simulated platoon has to respond to the same braking event.</p>
+    <p>A stop qualifies when the automated vehicle stays on its route, avoids collisions and leaves at least 0.5 m to the stopped car. We replay 200 platoons per qualifying stop. A safe platoon stop also requires no contact among all eleven vehicles.</p>
+    <p>The main comparison combines conventional fog at 10 and 20 m visibility with calibrated fog at 20 and 40 m. The second comparison uses calibrated fog at 10, 20 and 40 m. The two comparisons share the 20 and 40 m calibrated drives.</p>
+    <a href="https://github.com/Tequila7437/FogSpeed/blob/main/guides/RESULTS.md">Results and source records ↗</a>
+  </details>
+</section>

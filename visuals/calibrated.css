@@ -1,0 +1,40 @@
+#limits-view{font-variant-numeric:tabular-nums}
+#limits-view p{max-width:940px}
+#limits-totals{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;color:#c6dbe6}
+#limits-totals b{font-size:22px;color:white;margin-right:6px}
+.limits-grid{display:grid;grid-template-columns:1.28fr 1.18fr 1.18fr .89fr;gap:24px;align-items:center}
+.limits-head{margin:24px 0 10px;color:#d2e4ef;font-size:16px}
+#limits-rows article{border-top:1px solid #36546a;padding:14px 0}
+#limits-rows strong{color:var(--tone);font-size:17px}
+#limits-rows .limits-rule{display:block;color:#cde1eb;font-size:15px}
+.limits-measure>div{display:flex;align-items:baseline;justify-content:space-between;gap:4px;flex-wrap:wrap}
+.limits-measure b{font-size:18px}
+.limits-measure span{font-size:15px;color:#cde1eb}
+.limits-measure i{display:block;border-radius:3px;height:7px}
+.limits-measure>i{margin-top:5px;background:#2c4c61}
+.limits-measure>i i{background:var(--tone)}
+#limits-view #limits-summary{border-top:1px solid #36546a;padding-top:14px;text-align:left;color:#e9f6f9;font-size:16px}
+@media(max-width:990px){
+  .limits-grid{gap:14px}
+  #limits-rows strong{font-size:16px}
+}
+@media(max-width:860px){
+  .limits-grid{grid-template-columns:1fr 1fr 1fr}
+  .limits-head{display:none}
+  #limits-rows{margin-top:12px}
+  #limits-rows .limits-grid>div:first-child{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
+  .limits-measure:before{content:attr(data-unit);font-size:15px;color:#cde1eb}
+  .limits-measure>div{margin:3px 0}
+  #limits-totals{gap:6px 18px}
+}
+@media(max-width:740px){
+  #limits-view .choose{width:100%;display:flex;flex-wrap:wrap;gap:8px}
+  #limits-view select{font-size:16px;max-width:100%}
+  .limits-grid{grid-template-columns:1fr;gap:10px}
+  .limits-measure{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 4px;align-items:baseline}
+  .limits-measure>i{grid-column:1/-1;margin-top:3px}
+  .limits-measure b{font-size:16px}
+  .limits-measure>div{justify-content:flex-end;gap:7px;margin:0}
+  #limits-totals b{font-size:18px}
+  #limits-rows .limits-grid>div:first-child{display:block}
+}

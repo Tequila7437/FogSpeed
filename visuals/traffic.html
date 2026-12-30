@@ -1,0 +1,182 @@
+<section id="traffic-view" hidden>
+  <header>
+    <h1>Risk ahead and behind</h1>
+    <div class="choose">
+      <select id="traffic-policy" aria-label="Driving policy"></select>
+      <select id="traffic-fog" aria-label="Fog condition">
+        <option value="all">All four fog conditions</option>
+        <option value="LF20">20 m · Calibrated fog</option>
+        <option value="LF40">40 m · Calibrated fog</option>
+        <option value="S10">10 m · Conventional fog</option>
+        <option value="S20">20 m · Conventional fog</option>
+      </select>
+    </div>
+  </header>
+  <div class="board">
+    <div id="traffic-tabs" role="group" aria-label="Test">
+      <button data-section="when" aria-pressed="true">Warning time</button>
+      <button data-section="how" aria-pressed="false">Braking</button>
+      <button data-section="bias" aria-pressed="false">Visibility error</button>
+      <button data-section="advice" aria-pressed="false">Follower speed</button>
+    </div>
+    <div class="keyline">
+      <span class="free">Stop, no conflict</span>
+      <span class="risk">Stop, conflict</span>
+      <span class="other">Other outcome</span>
+      <span class="crash">Collision ahead</span>
+    </div>
+    <div id="traffic-bars"></div>
+    <p id="traffic-count"></p>
+  </div>
+  <p id="traffic-question"></p>
+  <div class="statbox" aria-live="polite">
+    <div><span>Stopped behind the car</span><strong id="traffic-stop"></strong></div>
+    <div><span>Stop with no follower conflict</span><strong id="traffic-free"></strong></div>
+    <div><span>Collisions ahead</span><strong id="traffic-crash"></strong></div>
+    <div><span>Lateral failures</span><strong id="traffic-lateral"></strong></div>
+  </div>
+  <p id="traffic-reading"></p>
+  <div id="brake-pairs" hidden>
+    <h2>When the vehicle stops with both braking rules</h2>
+    <p id="brake-pair-count" aria-live="polite"></p>
+    <div id="brake-dots"></div>
+    <p id="brake-definition"></p>
+  </div>
+  <div id="queue-view" hidden>
+    <header>
+      <h2>Where does the first contact occur?</h2>
+      <label><input type="checkbox" id="queue-all" checked> Combine all four policies</label>
+    </header>
+    <p id="queue-sample"></p>
+    <div id="queue-main">
+      <label for="queue-time">Time since approach began <output id="queue-seconds" for="queue-time"></output></label>
+      <input type="range" min="0" max="120" step="1" value="120" id="queue-time">
+      <div id="queue-legend">
+        <span>Fixed speed <b id="queue-fixed"></b></span>
+        <span>Ten-driver rule <b id="queue-ten"></b></span>
+      </div>
+      <div id="queue-plot" role="group" aria-label="First contacts by vehicle position"></div>
+      <p id="queue-value" aria-live="polite"></p>
+      <p>Position 1 is immediately behind the test vehicle. Positions 2 to 10 count contacts between two followers. The test vehicle stays at rest after each recorded stop.</p>
+      <section id="lead-panel" aria-labelledby="lead-title">
+        <h2 id="lead-title">How early do the drivers need to act?</h2>
+        <p id="lead-sample"></p>
+        <div id="lead-events" role="group" aria-label="Set the time of the speed advice">
+          <button type="button" data-t="-300">At the start</button>
+          <button type="button" data-t="-120">6 s earlier</button>
+          <button type="button" data-t="-60">3 s earlier</button>
+          <button type="button" data-t="0">At capture</button>
+          <button type="button" data-t="14">At report</button>
+        </div>
+        <label for="lead-time">Time from image capture <output id="lead-seconds" for="lead-time"></output></label>
+        <input type="range" min="0" max="70" step="1" id="lead-time">
+        <div id="lead-legend">
+          <span>FogSpeed <b id="lead-ten"></b></span>
+          <span>Standard <b id="lead-standard"></b></span>
+        </div>
+        <svg id="lead-curve" role="img" aria-label="Platoon success against action time. The two curves use the same approaches and followers."></svg>
+        <p id="lead-reading" aria-live="polite"></p>
+        <p>Zero marks the image that triggers the first report. The report arrives 0.7 seconds later. Earlier times use the recorded capture time in replay. We cap each driver's desired speed without changing the test vehicle's motion.</p>
+        <p>FogSpeed accounts for variation in sight distance and reaction time across ten drivers. The standard rule assumes 2.5 seconds to react and 3.4 m/s² of braking.</p>
+      </section>
+      <section id="alert-panel">
+        <h2>Can followers wait for detection?</h2>
+        <p id="alert-sample"></p>
+        <div id="alert-events" role="group" aria-label="Replay time">
+          <button type="button" data-t="-14" aria-pressed="false">Image capture</button>
+          <button type="button" data-t="0" aria-pressed="true">First report</button>
+          <label><input type="checkbox" id="alert-focus"> Zoom to ±5 s</label>
+        </div>
+        <label for="alert-time">Time from first report <output id="alert-seconds" for="alert-time"></output></label>
+        <input type="range" id="alert-time" min="-12" max="90" step="0.05" value="0">
+        <div id="alert-legend">
+          <span>Advice at report <b id="alert-report"></b></span>
+          <span>Advice at start <b id="alert-start"></b></span>
+        </div>
+        <svg id="alert-curve" role="img" aria-label="Cumulative share of replays with at least one contact by time relative to the observer's first report"></svg>
+        <div id="alert-bound" aria-live="polite">
+          <strong id="possible-rate"></strong>
+          <span id="possible-pairs"></span>
+        </div>
+        <p id="alert-reading"></p>
+        <p id="alert-pair"></p>
+        <details id="alert-delays">
+          <summary>What if drivers respond at different times?</summary>
+          <p>Drivers act immediately, after the mean reaction time of their platoon or after their own reaction time. Each bar counts successful stops without contact as a share of all approach and platoon pairs.</p>
+          <table aria-label="Successful stops with no contact, by advice time and response delay">
+            <thead>
+              <tr><th scope="col">Delay after advice</th><th scope="col">Advice at report</th><th scope="col">Advice at start</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">None</th><td id="sync-report"></td><td id="sync-start"></td></tr>
+              <tr><th scope="row">Platoon mean</th><td id="mean-report"></td><td id="mean-start"></td></tr>
+              <tr><th scope="row">Per driver</th><td id="individual-report"></td><td id="individual-start"></td></tr>
+            </tbody>
+          </table>
+        </details>
+      </section>
+      <section id="reach">
+        <h2>How far does the advice reach?</h2>
+        <p>The first drivers in line use the ten-driver rule. The others keep their original desired speeds. The bars locate each platoon's first contact over 120 seconds.</p>
+        <div id="reach-options" role="group" aria-label="Drivers using the advice">
+          <button data-k="0" aria-pressed="false">None</button>
+          <button data-k="4" aria-pressed="false">First 4</button>
+          <button data-k="5" aria-pressed="true">First 5</button>
+          <button data-k="6" aria-pressed="false">First 6</button>
+          <button data-k="10" aria-pressed="false">All ten</button>
+        </div>
+        <div id="reach-scores">
+          <span><b id="reach-front"></b> Stop with no conflict for follower 1</span>
+          <span><b id="reach-platoon"></b> Stop with no contact in the platoon</span>
+        </div>
+        <div id="reach-plot" role="group" aria-label="First contacts over 120 seconds"></div>
+        <p id="reach-value" aria-live="polite"></p>
+      </section>
+    </div>
+  </div>
+  <div id="follower-view" hidden>
+    <header>
+      <h2>Which followers face a conflict?</h2>
+      <select id="rear-mode" aria-label="Following drivers">
+        <option value="baseline">Standard response</option>
+        <option value="immediate">No reaction delay</option>
+        <option value="continuous">Continuous tracking</option>
+        <option value="unsettled">No warm-up</option>
+      </select>
+    </header>
+    <p id="rear-eligibility"></p>
+    <div id="rear-data">
+      <div id="paired-speed" hidden>
+        <div class="difference-copy">
+          <strong id="difference-at"></strong>
+          <span>Median speed difference, delayed minus immediate</span>
+          <span id="difference-sign"></span>
+        </div>
+        <div class="difference-plot">
+          <div class="difference-scale" aria-hidden="true">
+            <span id="difference-top"></span><span>0</span><span id="difference-bottom"></span>
+          </div>
+          <div>
+            <svg viewBox="0 0 400 86" preserveAspectRatio="none" role="img" aria-label="Paired speed difference up to receipt">
+              <path stroke="#8096a4" stroke-dasharray="3,4" d="M0,43H400" vector-effect="non-scaling-stroke"/>
+              <polyline id="difference-line" stroke="#17496c" stroke-width="3" stroke-linejoin="round" fill="none" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <div class="difference-time"><span>0 s</span><span id="difference-end"></span></div>
+          </div>
+        </div>
+      </div>
+      <div id="rear-key"><span>Immediate</span><span id="rear-late"></span></div>
+      <div id="rear-chart">
+        <div id="rear-axis" aria-hidden="true"><span>100%</span><span>50%</span><span>0%</span></div>
+        <div id="rear-bars" role="group" aria-label="Conflict rates by position behind the test vehicle"></div>
+      </div>
+      <p id="rear-diff" aria-live="polite"></p>
+      <p id="rear-explanation"></p>
+    </div>
+  </div>
+  <details>
+    <summary>Which road users do the bars track?</summary>
+    <p>A stopped car blocks the lane. The approaching vehicle must stop behind it with a gap of at least 0.5 m and stay on the road. Each approach is replayed with 200 simulated platoons. Green counts stops that also leave the immediate follower free of conflicts. Orange counts stops with a follower conflict. Red marks impacts with the stopped car. The remaining outcomes include lateral failures and drives without a qualifying stop.</p>
+    <p>The followers react to the approaching vehicle. The driving policy cannot see their reactions. Each of the ten reconstructed scenes contributes two runs per fog condition. Two scenes share a road segment.</p>
+  </details>
+</section>

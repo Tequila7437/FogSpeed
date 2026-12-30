@@ -27,9 +27,9 @@ def argument_parser(filename):
     for node in block:
         if not isinstance(node, ast.Assign) and "add_argument" not in ast.unparse(node):
             raise ValueError(f"Unexpected statement in {filename}")
-    namespace = dict(argparse=argparse, os=os, sys=sys, __file__=filename)
+    namespace = dict(argparse=argparse, os=os, sys=sys, Path=Path, __file__=filename)
     exec(compile(ast.Module(block, []), filename, "exec"), namespace)
-    return namespace["ap"]
+    return namespace.get("ap") or namespace["parser"]
 
 
 def parse(command, client=False):

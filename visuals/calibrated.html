@@ -1,0 +1,29 @@
+<section id="limits-view" hidden>
+  <header>
+    <h1>Early speed limits in calibrated fog</h1>
+    <div class="choose">
+      <select id="limits-policy" aria-label="Driving policy"></select>
+      <select id="limits-fog" aria-label="Visibility in calibrated fog">
+        <option value="all">All three visibility levels</option>
+        <option value="LF10">10 m visibility</option>
+        <option value="LF20">20 m visibility</option>
+        <option value="LF40">40 m visibility</option>
+      </select>
+    </div>
+  </header>
+  <p>Each test vehicle approaches a stopped car. Change the policy and visibility to compare five ways of advising the same ten following drivers in each platoon.</p>
+  <div class="board">
+    <div id="limits-totals" aria-live="polite"></div>
+    <div class="limits-grid limits-head">
+      <span>At the start → At first report</span>
+      <span>Platoon success</span>
+      <span>Replay with contact</span>
+      <span>Travel in 8 s</span>
+    </div>
+    <div id="limits-rows"></div>
+    <p id="limits-summary" aria-live="polite"></p>
+  </div>
+  <h2>When does the advice change?</h2>
+  <p>Matched advice uses the current visibility to limit the desired speed of each driver. The initial limit of 3.65 m/s corresponds to 20 m visibility. When the observer first reports the stopped car, drivers can keep that limit, switch to 1.96 m/s or use the current visibility.</p>
+  <p>A pair succeeds when the test vehicle stops with sufficient clearance, avoids lateral failure and the platoon avoids contact for 120 seconds. Contact rates and mean travel per driver cover only replays of qualifying stops. Each approach uses 200 platoons.</p>
+</section>

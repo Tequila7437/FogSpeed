@@ -8,17 +8,18 @@ authors:
     affiliation: Queen Mary University of London
 repository-code: "https://github.com/Tequila7437/FogSpeed"
 url: "https://tequila7437.github.io/FogSpeed/"
-version: "1.0.0"
-date-released: "2026-12-28"
+version: "2.0.0"
+date-released: "2026-12-30"
 keywords:
   - autonomous driving
   - fog
-  - sight distance
-  - closed-loop simulation
+  - intelligent transportation systems
   - risk-aware perception
+  - road safety
+  - visibility
 preferred-citation:
   type: unpublished
-  title: "From Sight Distance to Risk-Aware Speed Selection in Fog: Evaluating and Adapting End-to-End Driving Policies"
+  title: "Risk-Aware Perception in Fog: From Sight Distance to Speed Selection for Intelligent Transportation Systems"
   authors:
     - family-names: Cao
       given-names: Hongsen

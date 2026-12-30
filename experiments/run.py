@@ -58,6 +58,15 @@ def dataset(street):
 
 def planner(spec, requests):
     name = spec["client"]
+    if name == "drivor":
+        repository = "DrivoR"
+        py = os.environ.get("FOGSPEED_NAV", sys.executable)
+        params = {"policy": name, "navsim": LIB / repository, "weights": WEIGHTS}
+        return {
+            "command": [py, "-Bu", str(CLIENTS / "nav_client.py"), *options(params)],
+            "cwd": str(SIM),
+            "overlay": os.environ.get("FOGSPEED_NAV_OVERLAY", ""),
+        }
     if name.startswith("alpamayo"):
         return {"request": requests[spec["request"]]}
     recording = spec.get("record")
@@ -232,6 +241,51 @@ def service(job, output, env):
                     process.wait()
 
 
+@contextmanager
+def steering_service(job, output, env):
+    import tempfile
+
+    env.pop("FOGSPEED_STEERING_SOCKET", None)
+    env.pop("FOGSPEED_STEERING", None)
+    if "steering" not in job:
+        yield
+        return
+    mode = job["steering"]
+    if mode not in ("native", "distilled"):
+        raise ValueError(mode)
+    env["FOGSPEED_STEERING"] = mode
+    if mode == "native":
+        yield
+        return
+    with tempfile.TemporaryDirectory(prefix="turn_") as tmp:
+        socket = Path(tmp) / "server"
+        if len(os.fsencode(socket)) >= 108:
+            raise ValueError("Use a shorter TMPDIR for the steering socket")
+        env["FOGSPEED_STEERING_SOCKET"] = str(socket)
+        worker = dict(env, OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
+        if worker.get("FOGSPEED_LTF_OVERLAY"):
+            worker["PYTHONPATH"] = worker["FOGSPEED_LTF_OVERLAY"]
+        with (output / "steering.log").open("x") as log:
+            process = subprocess.Popen(
+                job["visual_controller"], cwd=job["cwd"], env=worker, stdout=log, stderr=subprocess.STDOUT
+            )
+            try:
+                deadline = time.monotonic() + 300
+                while not socket.is_socket():
+                    if process.poll() is not None or time.monotonic() > deadline:
+                        raise RuntimeError(f"Steering startup failed. See {log.name}")
+                    time.sleep(0.25)
+                yield
+            finally:
+                if process.poll() is None:
+                    process.terminate()
+                    try:
+                        process.wait(timeout=15)
+                    except subprocess.TimeoutExpired:
+                        process.kill()
+                        process.wait()
+
+
 def execute(job):
     for file in job.get("requires", []):
         if not Path(file).is_file():
@@ -252,7 +306,11 @@ def execute(job):
     for key, values in job.get("files", {}).items():
         (output / (key + ".json")).write_text(json.dumps(values, indent=2))
     env["FOGSPEED_CLIENT"] = str(output / "client.json")
-    with service(job, output, env), (output / "driver.log").open("x") as log:
+    with (
+        steering_service(job, output, env),
+        service(job, output, env),
+        (output / "driver.log").open("x") as log,
+    ):
         process = subprocess.Popen(
             job["command"],
             cwd=job["cwd"],

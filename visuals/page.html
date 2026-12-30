@@ -2,9 +2,9 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Compare two ways of approaching a stopped car in fog. Replay 80 paired simulations of Alpamayo 1.5 on ten streets.">
+<meta name="description" content="Explore how visibility, driving policies and the timing of speed advice affect an automated vehicle and ten drivers behind it in fog.">
 <link rel="icon" href="data:,">
-<title>FogSpeed · Driving in fog</title>
+<title>FogSpeed · Risk-aware perception in fog</title>
 <style>
 *{box-sizing:border-box}
 body{background:#eaf0f2;color:#132c3a;font:17px/1.5 Arial,Helvetica,sans-serif;margin:0}
@@ -47,15 +47,25 @@ a{color:#096351}
   [data-k="braking"]{font-size:32px;transform:translate(-432px,63px)}
 }
 /*LABCSS*/
+/*TRAFFICCSS*/
+/*ADVICECSS*/
+/*LIMITCSS*/
+/*OVERVIEWCSS*/
 </style>
 <main>
 <nav aria-label="Experiments">
+<a href="#overview">Overview</a>
 <a href="#braking">Stopped car</a>
+<a href="#traffic">Traffic risk</a>
+<a href="#advice">Speed advice</a>
+<a href="#limits">Early limits</a>
 <a href="#speed">Empty streets</a>
 <a href="#calibration">Fog chamber</a>
 <a class="source" href="https://github.com/Tequila7437/FogSpeed" aria-label="View code and results on GitHub">GitHub ↗</a>
 </nav>
-<section id="paired-view">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><!--VEHICLES--></svg>
+<!--OVERVIEW-->
+<section id="paired-view" hidden>
 <header><h1>80 paired drives in fog</h1>
 <select id="case" aria-label="Street, visibility, fog model and seed"></select></header>
 <div class="figure"><!--REPLAY--></div>
@@ -75,10 +85,23 @@ a{color:#096351}
 <p>At the first report, compare the gap with the distance needed to brake immediately at 3 m/s². This calculation excludes reaction time. Later frames retain that comparison. Speed and gap on the left continue to update every 0.1 s.</p>
 </details>
 </section>
+<!--TRAFFIC-->
+<!--ADVICE-->
+<!--LIMITBODY-->
 <!--LAB-->
 </main>
 <script type="application/json" id="examples"><!--RECORDS--></script>
 <script type="application/json" id="measurements"><!--DATA--></script>
 <script>/*SCRIPT*/</script>
+<script type="application/json" id="traffic-records"><!--TRAFFICDATA--></script>
+<script type="application/json" id="follower-records"><!--FOLLOWERDATA--></script>
+<script type="application/json" id="queue-records"><!--QUEUEDATA--></script>
+<script>/*TRAFFICJS*/</script>
+<script type="application/json" id="advice-records"><!--ADVICEDATA--></script>
+<script>/*ADVICEJS*/</script>
+<script type="application/json" id="limits-records"><!--LIMITDATA--></script>
+<script>/*LIMITJS*/</script>
+<script type="application/json" id="overview-records"><!--OVERVIEWDATA--></script>
+<script>/*OVERVIEWJS*/</script>
 <script>/*LABJS*/</script>
 </html>

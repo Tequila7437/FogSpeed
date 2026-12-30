@@ -1,0 +1,8472 @@
+{
+  "folds": [
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 5,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 5,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 5,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 6,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 5,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 6,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 7
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54946,
+            57348
+          ],
+          "tuned": [
+            54700,
+            57348
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55482,
+            57888
+          ],
+          "tuned": [
+            55230,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55584,
+            57888
+          ],
+          "tuned": [
+            55334,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 7,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 1,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 3,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 4,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 2,
+        "dense": 0,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91054,
+            93280
+          ],
+          "tuned": [
+            90502,
+            93280
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55624,
+            57996
+          ],
+          "tuned": [
+            55376,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54808,
+            57028
+          ],
+          "tuned": [
+            54558,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 6,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            90466,
+            92620
+          ],
+          "tuned": [
+            89880,
+            92620
+          ]
+        },
+        "light": {
+          "original": [
+            51446,
+            53800
+          ],
+          "tuned": [
+            51184,
+            53800
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 6
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55094,
+            57456
+          ],
+          "tuned": [
+            54842,
+            57456
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54622,
+            57028
+          ],
+          "tuned": [
+            54368,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 2,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93240,
+            95372
+          ],
+          "tuned": [
+            92698,
+            95372
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 48,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            52870,
+            55120
+          ],
+          "tuned": [
+            52298,
+            55120
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55564,
+            57888
+          ],
+          "tuned": [
+            55324,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54722,
+            57028
+          ],
+          "tuned": [
+            54466,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55432,
+            57780
+          ],
+          "tuned": [
+            55172,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55486,
+            57888
+          ],
+          "tuned": [
+            55234,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 7,
+        "light": 13
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92318,
+            94242
+          ],
+          "tuned": [
+            91772,
+            94242
+          ]
+        },
+        "light": {
+          "original": [
+            53502,
+            55756
+          ],
+          "tuned": [
+            53262,
+            55756
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55394,
+            57780
+          ],
+          "tuned": [
+            55148,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55374,
+            57780
+          ],
+          "tuned": [
+            55124,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55480,
+            57888
+          ],
+          "tuned": [
+            55228,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 7,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91988,
+            94242
+          ],
+          "tuned": [
+            91420,
+            94242
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 1,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93338,
+            95598
+          ],
+          "tuned": [
+            92772,
+            95598
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55620,
+            57996
+          ],
+          "tuned": [
+            55364,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55372,
+            57780
+          ],
+          "tuned": [
+            55120,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55478,
+            57888
+          ],
+          "tuned": [
+            55228,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54576,
+            56922
+          ],
+          "tuned": [
+            54318,
+            56922
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 5
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            53330,
+            55640
+          ],
+          "tuned": [
+            53066,
+            55640
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55262,
+            57672
+          ],
+          "tuned": [
+            55010,
+            57672
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55334,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            53414,
+            55744
+          ],
+          "tuned": [
+            53172,
+            55744
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 36,
+        "light": 23
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            83924,
+            86020
+          ],
+          "tuned": [
+            83422,
+            86020
+          ]
+        },
+        "light": {
+          "original": [
+            42188,
+            44268
+          ],
+          "tuned": [
+            41962,
+            44268
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 47
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92918,
+            95146
+          ],
+          "tuned": [
+            92352,
+            95146
+          ]
+        },
+        "light": {
+          "original": [
+            50642,
+            53028
+          ],
+          "tuned": [
+            50406,
+            53028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 10,
+        "light": 32
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91334,
+            93564
+          ],
+          "tuned": [
+            90778,
+            93564
+          ]
+        },
+        "light": {
+          "original": [
+            52278,
+            54648
+          ],
+          "tuned": [
+            52048,
+            54648
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 5,
+        "light": 10
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92444,
+            94694
+          ],
+          "tuned": [
+            91890,
+            94694
+          ]
+        },
+        "light": {
+          "original": [
+            54648,
+            57024
+          ],
+          "tuned": [
+            54412,
+            57024
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 58,
+        "light": 15
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            75832,
+            77456
+          ],
+          "tuned": [
+            75360,
+            77456
+          ]
+        },
+        "light": {
+          "original": [
+            54090,
+            56484
+          ],
+          "tuned": [
+            53852,
+            56484
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 86,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            73442,
+            75480
+          ],
+          "tuned": [
+            72958,
+            75480
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 25,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            87542,
+            89600
+          ],
+          "tuned": [
+            87046,
+            89600
+          ]
+        },
+        "light": {
+          "original": [
+            54728,
+            57028
+          ],
+          "tuned": [
+            54500,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54512,
+            56922
+          ],
+          "tuned": [
+            54262,
+            56922
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 16,
+        "light": 6
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            89368,
+            91616
+          ],
+          "tuned": [
+            88810,
+            91616
+          ]
+        },
+        "light": {
+          "original": [
+            54392,
+            56498
+          ],
+          "tuned": [
+            54138,
+            56498
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55334,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 5,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            90126,
+            92214
+          ],
+          "tuned": [
+            89570,
+            92214
+          ]
+        },
+        "light": {
+          "original": [
+            52578,
+            54876
+          ],
+          "tuned": [
+            52338,
+            54876
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92408,
+            94528
+          ],
+          "tuned": [
+            91846,
+            94528
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 9,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            87396,
+            89464
+          ],
+          "tuned": [
+            86850,
+            89464
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91702,
+            93906
+          ],
+          "tuned": [
+            91162,
+            93906
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 4,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91472,
+            93684
+          ],
+          "tuned": [
+            90902,
+            93684
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 2,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92538,
+            94752
+          ],
+          "tuned": [
+            91978,
+            94752
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92366,
+            94528
+          ],
+          "tuned": [
+            91804,
+            94528
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 2,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91930,
+            94128
+          ],
+          "tuned": [
+            91348,
+            94128
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 5
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92890,
+            95146
+          ],
+          "tuned": [
+            92324,
+            95146
+          ]
+        },
+        "light": {
+          "original": [
+            55216,
+            57564
+          ],
+          "tuned": [
+            54962,
+            57564
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 10,
+        "light": 6
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            90798,
+            92960
+          ],
+          "tuned": [
+            90240,
+            92960
+          ]
+        },
+        "light": {
+          "original": [
+            55148,
+            57456
+          ],
+          "tuned": [
+            54904,
+            57456
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 5,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91316,
+            93462
+          ],
+          "tuned": [
+            90766,
+            93462
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 8,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            88146,
+            90308
+          ],
+          "tuned": [
+            87592,
+            90308
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 4,
+        "light": 16
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92668,
+            94920
+          ],
+          "tuned": [
+            92104,
+            94920
+          ]
+        },
+        "light": {
+          "original": [
+            53968,
+            56376
+          ],
+          "tuned": [
+            53730,
+            56376
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 21
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            53476,
+            55836
+          ],
+          "tuned": [
+            53248,
+            55836
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 1,
+        "light": 10
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93370,
+            95598
+          ],
+          "tuned": [
+            92814,
+            95598
+          ]
+        },
+        "light": {
+          "original": [
+            54662,
+            57024
+          ],
+          "tuned": [
+            54418,
+            57024
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 63,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            76736,
+            78016
+          ],
+          "tuned": [
+            76584,
+            78016
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 20,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            86740,
+            88944
+          ],
+          "tuned": [
+            86200,
+            88944
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 23
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            52860,
+            54696
+          ],
+          "tuned": [
+            52754,
+            54696
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 1,
+        "light": 20
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93340,
+            95598
+          ],
+          "tuned": [
+            92772,
+            95598
+          ]
+        },
+        "light": {
+          "original": [
+            53576,
+            55944
+          ],
+          "tuned": [
+            53312,
+            55944
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 7
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54942,
+            57348
+          ],
+          "tuned": [
+            54690,
+            57348
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54644,
+            57028
+          ],
+          "tuned": [
+            54398,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55482,
+            57888
+          ],
+          "tuned": [
+            55230,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55334,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55482,
+            57888
+          ],
+          "tuned": [
+            55230,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 10
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54634,
+            57024
+          ],
+          "tuned": [
+            54380,
+            57024
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55480,
+            57888
+          ],
+          "tuned": [
+            55226,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 7
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54946,
+            57348
+          ],
+          "tuned": [
+            54698,
+            57348
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 25
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            53002,
+            55404
+          ],
+          "tuned": [
+            52754,
+            55404
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 5,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92438,
+            94694
+          ],
+          "tuned": [
+            91876,
+            94694
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 31,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            86586,
+            88818
+          ],
+          "tuned": [
+            86044,
+            88818
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 8,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91776,
+            94016
+          ],
+          "tuned": [
+            91214,
+            94016
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 9,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            91536,
+            93790
+          ],
+          "tuned": [
+            90980,
+            93790
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92890,
+            95146
+          ],
+          "tuned": [
+            92328,
+            95146
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55478,
+            57888
+          ],
+          "tuned": [
+            55228,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 4,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92102,
+            94304
+          ],
+          "tuned": [
+            91544,
+            94304
+          ]
+        },
+        "light": {
+          "original": [
+            55598,
+            57996
+          ],
+          "tuned": [
+            55344,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 12,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            90916,
+            93112
+          ],
+          "tuned": [
+            90382,
+            93112
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 1,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93338,
+            95598
+          ],
+          "tuned": [
+            92772,
+            95598
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55478,
+            57888
+          ],
+          "tuned": [
+            55228,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55374,
+            57780
+          ],
+          "tuned": [
+            55124,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55594,
+            57996
+          ],
+          "tuned": [
+            55344,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 3,
+        "light": 13
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92888,
+            95146
+          ],
+          "tuned": [
+            92320,
+            95146
+          ]
+        },
+        "light": {
+          "original": [
+            50818,
+            52900
+          ],
+          "tuned": [
+            50582,
+            52900
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55532,
+            57888
+          ],
+          "tuned": [
+            55286,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 1,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93340,
+            95598
+          ],
+          "tuned": [
+            92774,
+            95598
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55334,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 11
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54518,
+            56916
+          ],
+          "tuned": [
+            54266,
+            56916
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54634,
+            57028
+          ],
+          "tuned": [
+            54394,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 5
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54196,
+            56604
+          ],
+          "tuned": [
+            53948,
+            56604
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55264,
+            57672
+          ],
+          "tuned": [
+            55016,
+            57672
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 10
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            51922,
+            54162
+          ],
+          "tuned": [
+            51682,
+            54162
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54624,
+            57028
+          ],
+          "tuned": [
+            54372,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 5
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55208,
+            57564
+          ],
+          "tuned": [
+            54958,
+            57564
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 6
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            53198,
+            55536
+          ],
+          "tuned": [
+            52956,
+            55536
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55598,
+            57996
+          ],
+          "tuned": [
+            55348,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55370,
+            57672
+          ],
+          "tuned": [
+            55122,
+            57672
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55482,
+            57888
+          ],
+          "tuned": [
+            55232,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 11
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54580,
+            56916
+          ],
+          "tuned": [
+            54328,
+            56916
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55478,
+            57888
+          ],
+          "tuned": [
+            55228,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55334,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 27
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            47492,
+            49632
+          ],
+          "tuned": [
+            47250,
+            49632
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 7
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54958,
+            57348
+          ],
+          "tuned": [
+            54710,
+            57348
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55262,
+            57672
+          ],
+          "tuned": [
+            55014,
+            57672
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 5
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54278,
+            56604
+          ],
+          "tuned": [
+            54030,
+            56604
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55508,
+            57888
+          ],
+          "tuned": [
+            55258,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54620,
+            57028
+          ],
+          "tuned": [
+            54370,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55480,
+            57888
+          ],
+          "tuned": [
+            55230,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 9
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54736,
+            57132
+          ],
+          "tuned": [
+            54490,
+            57132
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 8
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54856,
+            57240
+          ],
+          "tuned": [
+            54608,
+            57240
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 5
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55164,
+            57564
+          ],
+          "tuned": [
+            54912,
+            57564
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55594,
+            57996
+          ],
+          "tuned": [
+            55344,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55480,
+            57888
+          ],
+          "tuned": [
+            55228,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 12
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54406,
+            56808
+          ],
+          "tuned": [
+            54160,
+            56808
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55586,
+            57996
+          ],
+          "tuned": [
+            55334,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55594,
+            57996
+          ],
+          "tuned": [
+            55344,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 2
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55510,
+            57888
+          ],
+          "tuned": [
+            55258,
+            57888
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 12
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54566,
+            56808
+          ],
+          "tuned": [
+            54342,
+            56808
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55374,
+            57780
+          ],
+          "tuned": [
+            55122,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55372,
+            57780
+          ],
+          "tuned": [
+            55120,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 4
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55276,
+            57672
+          ],
+          "tuned": [
+            55028,
+            57672
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 3
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55376,
+            57780
+          ],
+          "tuned": [
+            55124,
+            57780
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 1,
+        "light": 0
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            92788,
+            94976
+          ],
+          "tuned": [
+            92224,
+            94976
+          ]
+        },
+        "light": {
+          "original": [
+            55694,
+            58104
+          ],
+          "tuned": [
+            55442,
+            58104
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55588,
+            57996
+          ],
+          "tuned": [
+            55336,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            55594,
+            57996
+          ],
+          "tuned": [
+            55344,
+            57996
+          ]
+        }
+      },
+      "selected": "original"
+    },
+    {
+      "held": {
+        "clear": 0,
+        "dense": 0,
+        "light": 1
+      },
+      "remaining": {
+        "dense": {
+          "original": [
+            93564,
+            95824
+          ],
+          "tuned": [
+            92996,
+            95824
+          ]
+        },
+        "light": {
+          "original": [
+            54618,
+            57028
+          ],
+          "tuned": [
+            54366,
+            57028
+          ]
+        }
+      },
+      "selected": "original"
+    }
+  ],
+  "scores": {
+    "clear": {
+      "original": {
+        "bins": [
+          [
+            115,
+            81,
+            2.867932689580888
+          ],
+          [
+            14,
+            14,
+            2.1860178040481637
+          ],
+          [
+            12,
+            12,
+            2.8302625367231093
+          ],
+          [
+            8,
+            8,
+            2.8926649607711528
+          ],
+          [
+            5,
+            5,
+            2.375465450326773
+          ],
+          [
+            9,
+            9,
+            5.011945690184485
+          ],
+          [
+            17,
+            17,
+            11.020915197245785
+          ],
+          [
+            22,
+            21,
+            16.64400656762328
+          ],
+          [
+            33,
+            33,
+            28.22405802469584
+          ],
+          [
+            57,
+            56,
+            54.016503257951506
+          ]
+        ],
+        "false_alarm": 2,
+        "hit": 136,
+        "rank": [
+          16746,
+          18432
+        ]
+      },
+      "selected": {
+        "bins": [
+          [
+            115,
+            81,
+            2.867932689580888
+          ],
+          [
+            14,
+            14,
+            2.1860178040481637
+          ],
+          [
+            12,
+            12,
+            2.8302625367231093
+          ],
+          [
+            8,
+            8,
+            2.8926649607711528
+          ],
+          [
+            5,
+            5,
+            2.375465450326773
+          ],
+          [
+            9,
+            9,
+            5.011945690184485
+          ],
+          [
+            17,
+            17,
+            11.020915197245785
+          ],
+          [
+            22,
+            21,
+            16.64400656762328
+          ],
+          [
+            33,
+            33,
+            28.22405802469584
+          ],
+          [
+            57,
+            56,
+            54.016503257951506
+          ]
+        ],
+        "false_alarm": 2,
+        "hit": 136,
+        "rank": [
+          16746,
+          18432
+        ]
+      },
+      "tuned": {
+        "bins": [
+          [
+            105,
+            71,
+            3.0993318332449222
+          ],
+          [
+            15,
+            15,
+            2.0559363051603023
+          ],
+          [
+            12,
+            12,
+            3.070841189621083
+          ],
+          [
+            8,
+            8,
+            2.7815330832641347
+          ],
+          [
+            7,
+            7,
+            3.096441754954075
+          ],
+          [
+            7,
+            7,
+            3.934089855045463
+          ],
+          [
+            9,
+            9,
+            5.827696213998682
+          ],
+          [
+            18,
+            18,
+            13.558925160601225
+          ],
+          [
+            39,
+            38,
+            33.336643691729755
+          ],
+          [
+            72,
+            71,
+            67.99384522807725
+          ]
+        ],
+        "false_alarm": 2,
+        "hit": 143,
+        "rank": [
+          16638,
+          18432
+        ]
+      }
+    },
+    "dense": {
+      "original": {
+        "bins": [
+          [
+            101,
+            10,
+            1.7466906881375783
+          ],
+          [
+            22,
+            16,
+            3.117042217830444
+          ],
+          [
+            9,
+            7,
+            2.379948893961255
+          ],
+          [
+            8,
+            3,
+            2.7772674660032113
+          ],
+          [
+            9,
+            7,
+            4.00396321045578
+          ],
+          [
+            5,
+            1,
+            2.748794992956249
+          ],
+          [
+            11,
+            10,
+            7.246184914384418
+          ],
+          [
+            20,
+            20,
+            15.320539289621959
+          ],
+          [
+            122,
+            121,
+            105.38835887524988
+          ],
+          [
+            230,
+            229,
+            216.6314982602846
+          ]
+        ],
+        "false_alarm": 7,
+        "hit": 381,
+        "rank": [
+          93564,
+          95824
+        ]
+      },
+      "selected": {
+        "bins": [
+          [
+            101,
+            10,
+            1.7466906881375783
+          ],
+          [
+            22,
+            16,
+            3.117042217830444
+          ],
+          [
+            9,
+            7,
+            2.379948893961255
+          ],
+          [
+            8,
+            3,
+            2.7772674660032113
+          ],
+          [
+            9,
+            7,
+            4.00396321045578
+          ],
+          [
+            5,
+            1,
+            2.748794992956249
+          ],
+          [
+            11,
+            10,
+            7.246184914384418
+          ],
+          [
+            20,
+            20,
+            15.320539289621959
+          ],
+          [
+            122,
+            121,
+            105.38835887524988
+          ],
+          [
+            230,
+            229,
+            216.6314982602846
+          ]
+        ],
+        "false_alarm": 7,
+        "hit": 381,
+        "rank": [
+          93564,
+          95824
+        ]
+      },
+      "tuned": {
+        "bins": [
+          [
+            93,
+            9,
+            1.8736313622175667
+          ],
+          [
+            13,
+            7,
+            1.846934627989562
+          ],
+          [
+            13,
+            7,
+            3.136193741902934
+          ],
+          [
+            8,
+            6,
+            2.65174554584727
+          ],
+          [
+            10,
+            7,
+            4.611287990345606
+          ],
+          [
+            7,
+            4,
+            3.9647823871057946
+          ],
+          [
+            7,
+            4,
+            4.639053754585452
+          ],
+          [
+            12,
+            9,
+            8.972702574701762
+          ],
+          [
+            42,
+            41,
+            36.602601244594005
+          ],
+          [
+            332,
+            330,
+            316.94288334441245
+          ]
+        ],
+        "false_alarm": 12,
+        "hit": 388,
+        "rank": [
+          92996,
+          95824
+        ]
+      }
+    },
+    "light": {
+      "original": {
+        "bins": [
+          [
+            95,
+            47,
+            2.5534030151431124
+          ],
+          [
+            19,
+            17,
+            2.7549085494851706
+          ],
+          [
+            21,
+            21,
+            4.924916937076225
+          ],
+          [
+            9,
+            9,
+            3.1976794503510098
+          ],
+          [
+            10,
+            8,
+            4.564272099997568
+          ],
+          [
+            15,
+            14,
+            8.414703446767778
+          ],
+          [
+            27,
+            27,
+            17.81345961073834
+          ],
+          [
+            51,
+            51,
+            38.54558488237052
+          ],
+          [
+            109,
+            108,
+            93.2953210070632
+          ],
+          [
+            236,
+            236,
+            222.82978777718318
+          ]
+        ],
+        "false_alarm": 2,
+        "hit": 436,
+        "rank": [
+          55694,
+          58104
+        ]
+      },
+      "selected": {
+        "bins": [
+          [
+            95,
+            47,
+            2.5534030151431124
+          ],
+          [
+            19,
+            17,
+            2.7549085494851706
+          ],
+          [
+            21,
+            21,
+            4.924916937076225
+          ],
+          [
+            9,
+            9,
+            3.1976794503510098
+          ],
+          [
+            10,
+            8,
+            4.564272099997568
+          ],
+          [
+            15,
+            14,
+            8.414703446767778
+          ],
+          [
+            27,
+            27,
+            17.81345961073834
+          ],
+          [
+            51,
+            51,
+            38.54558488237052
+          ],
+          [
+            109,
+            108,
+            93.2953210070632
+          ],
+          [
+            236,
+            236,
+            222.82978777718318
+          ]
+        ],
+        "false_alarm": 2,
+        "hit": 436,
+        "rank": [
+          55694,
+          58104
+        ]
+      },
+      "tuned": {
+        "bins": [
+          [
+            88,
+            41,
+            2.9003468023353567
+          ],
+          [
+            15,
+            13,
+            2.268291818984664
+          ],
+          [
+            17,
+            16,
+            4.0824964612923065
+          ],
+          [
+            11,
+            11,
+            3.841783320914202
+          ],
+          [
+            11,
+            11,
+            4.940987497929477
+          ],
+          [
+            9,
+            7,
+            4.873187191909152
+          ],
+          [
+            21,
+            20,
+            13.726546283442909
+          ],
+          [
+            28,
+            28,
+            20.99681856971386
+          ],
+          [
+            69,
+            69,
+            59.452638529842524
+          ],
+          [
+            323,
+            322,
+            307.48620743763007
+          ]
+        ],
+        "false_alarm": 4,
+        "hit": 446,
+        "rank": [
+          55442,
+          58104
+        ]
+      }
+    }
+  }
+}

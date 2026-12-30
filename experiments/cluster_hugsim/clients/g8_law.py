@@ -36,7 +36,7 @@ class G8Law:
             and (0.0 <= bias <= 1.0)
             and (0.0 <= v_rel <= 5.0)
         ):
-            raise ValueError(f"Invalid speed controller settings venv={venv} a_env={a_env} lead={lead} bias={bias} v_rel={v_rel}")
+            raise ValueError(f"Invalid control parameters {venv} {a_env} {lead} {bias} {v_rel}")
         self.venv, self.a_env, self.lead, self.bias, self.v_rel, self.veto_thr = (
             float(venv),
             float(a_env),
@@ -51,7 +51,14 @@ class G8Law:
         if self.st is None:
             self.st = gov4_init(v, t, G8["see_n"])
             self.st["v_cmd"] = lead_v(v, self.venv, self.a_env, self.lead)
-        score = None if s0 is None else veto_score(float(s0), float(s2), self.veto_thr)
+        if s0 is None:
+            score = None
+        elif s0 <= 0:
+            score = float(s0)
+        else:
+            if s2 is None:
+                raise ValueError("An in-lane detection requires a parked-car score")
+            score = veto_score(float(s0), float(s2), self.veto_thr)
         self.st, onset = gov6_update(
             self.st,
             t,
@@ -78,7 +85,7 @@ class G8Law:
             "latched": bool(self.st["latched"]),
             "cruise": bool(cruise),
             "onset": bool(onset),
-            "vetoed": bool(s0 is not None and float(s2) > self.veto_thr and (float(s0) > 0)),
+            "vetoed": bool(s0 is not None and float(s0) > 0 and float(s2) > self.veto_thr),
         }
 
 

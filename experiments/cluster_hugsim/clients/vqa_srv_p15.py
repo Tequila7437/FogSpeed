@@ -51,10 +51,17 @@ def load(ckpt):
 def make_vqa(model, processor, helper, torch, cam_idx, ids):
     yes_ids, no_ids, gc = ids
 
-    def vqa_scores(x, qs):
+    def vqa_scores(x, qs, front=False, veto_only=False):
         out = []
+        if veto_only and len(qs) != 2:
+            raise ValueError("Expected the in-lane question and the parked-car veto")
         for q in qs:
-            msg = helper.create_vqa_message(x.flatten(0, 1), question=q, camera_indices=cam_idx)
+            if veto_only and out and out[0][0] <= 0:
+                out.append(None)
+                break
+            msg = helper.create_vqa_message(
+                x.flatten(0, 1), question=q, camera_indices=cam_idx[1:2] if front else cam_idx
+            )
             inp = processor.apply_chat_template(
                 msg,
                 tokenize=True,
@@ -130,7 +137,16 @@ def main():
         out = {"k": req.get("k")}
         try:
             x = frozen(req["npz"], torch)
-            out.update({"q": vqa_scores(x, req["questions"]), "shape": list(x.shape)})
+            front = req.get("front", False)
+            if front:
+                assert CAMS[1] == "CAM_FRONT" and int(cam_idx[1]) == 1
+                x = x[1:2].contiguous()
+            out.update(
+                {
+                    "q": vqa_scores(x, req["questions"], front, req.get("veto_only", False)),
+                    "shape": list(x.shape),
+                }
+            )
         except Exception as e:
             traceback.print_exc()
             sys.stdout.flush()

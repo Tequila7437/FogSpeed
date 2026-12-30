@@ -1,0 +1,38 @@
+<section id="advice-view" hidden>
+  <header>
+    <h1>Speed advice for ten followers</h1>
+    <div class="choose">
+      <select id="advice-policy" aria-label="Driving policy"></select>
+      <select id="advice-dataset" aria-label="Road dataset"></select>
+    </div>
+  </header>
+  <div class="board">
+    <div class="advice-controls">
+      <div id="advice-visibility" role="group" aria-label="Visibility">
+        <button data-v="all" aria-pressed="true">All</button>
+        <button data-v="10" aria-pressed="false">10 m</button>
+        <button data-v="20" aria-pressed="false">20 m</button>
+        <button data-v="40" aria-pressed="false">40 m</button>
+      </div>
+      <div id="advice-outcome" role="group" aria-label="Platoon outcome">
+        <button data-event="contact" aria-pressed="true">No contact</button>
+        <button data-event="conflict" aria-pressed="false">No conflict</button>
+      </div>
+    </div>
+    <p id="advice-question"></p>
+    <div class="advice-heading"><span>Speed rule</span><span>Mean desired speed</span><span id="advice-label"></span></div>
+    <div id="advice-rows"></div>
+    <p id="advice-count" aria-live="polite"></p>
+  </div>
+  <h2>What changes when drivers use visibility?</h2>
+  <p>Each driver has the same mean desired speed across all fog conditions under the fixed and ten-driver rules. The ten-driver rule lets drivers slow down more in dense fog and less in lighter fog.</p>
+  <div id="advice-deltas"></div>
+  <p id="advice-units"></p>
+  <details>
+    <summary>How does each speed rule work?</summary>
+    <p>The test vehicle follows its recorded trajectory with the safety layer active. Each simulated driver follows the vehicle ahead. Advice changes the speed drivers aim for, leaving the initial speed and gap unchanged.</p>
+    <p>The reference assumes a reaction time of 2.5 seconds. The one-driver and ten-driver rules use the distribution of reaction times and sight distances. We select a speed at which the chance of needing more distance than the driver can see is 5% for one driver or 0.5% per driver for ten. All ten followers receive the advice under both rules.</p>
+    <p>The fixed rule gives each driver the same desired speed in every fog condition. This speed equals that driver's average under the ten-driver rule. All four rules leave lower desired speeds unchanged.</p>
+    <p>A contact occurs when a follower touches the vehicle ahead. A conflict includes contact, a time to collision below 1.5 seconds or a required deceleration above 3.4 m/s². A successful approach requires the test vehicle to stop behind the car with at least 0.5 m of clearance and stay on the road. We then check all ten followers.</p>
+  </details>
+</section>

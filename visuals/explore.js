@@ -147,22 +147,41 @@ $("light").onchange = chamberPlot;
 
 function activeView() {
   const key = location.hash.slice(1);
-  return ["speed","calibration"].includes(key) ? key : "braking";
+  if (!key || key === "overview") return "overview";
+  if (key === "timing" || key === "lead") return "traffic";
+  return ["speed","calibration","traffic","advice","limits"].includes(key) ? key : "braking";
 }
 function renderActive() {
   const active = activeView();
   if(active==="speed") emptyRoad();
+  if(active==="traffic") renderTraffic();
+  if(active==="advice") renderAdvice();
+  if(active==="limits") renderLimits();
   if(active==="calibration") chamberPlot();
 }
 function selectView() {
   const active = activeView();
-  for(const [key, id] of [["braking","paired-view"],["speed","speed-view"],["calibration","fog-view"]]) {
+  for(const [key, id] of [["overview","overview-view"],["braking","paired-view"],["speed","speed-view"],["calibration","fog-view"],["traffic","traffic-view"],["advice","advice-view"],["limits","limits-view"]]) {
     $(id).hidden = active !== key;
     const tab = document.querySelector('nav a[href="#'+key+'"]');
     if (active===key) tab.setAttribute("aria-current", "page");
     else tab.removeAttribute("aria-current");
   }
-  renderActive();
+  if (location.hash==="#timing" || location.hash==="#lead") {
+    const isLead = location.hash==="#lead";
+    if (isLead) leadTick = -60;
+    $("traffic-fog").value = "all";
+    $("queue-all").checked = true;
+    $("alert-time").value = 0;
+    document.querySelector('#traffic-tabs [data-section="advice"]').click();
+    requestAnimationFrame(() => {
+      const panel = $(isLead ? "lead-panel" : "alert-panel");
+      panel.scrollIntoView({block: "start"});
+    });
+  } else {
+    renderActive();
+    window.scrollTo(0, 0);
+  }
 }
 window.addEventListener("hashchange", selectView);
 window.addEventListener("resize", renderActive);

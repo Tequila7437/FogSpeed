@@ -13,6 +13,8 @@ sys.path.append(os.getcwd())
 import numpy as np
 
 POLICY_CAMS = ("CAM_FRONT_LEFT", "CAM_FRONT", "CAM_FRONT_RIGHT")
+if os.environ.get("FOGSPEED_POLICY") == "drivor":
+    POLICY_CAMS += ("CAM_BACK",)
 
 
 def io_with_watchdog(fn, proc, timeout):

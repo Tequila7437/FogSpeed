@@ -42,6 +42,7 @@ def simulate(
     model="idm",
     x_init=None,
     probe_every=0,
+    record_first=False,
 ):
     P = idm or C.IDM
     T, a, b, dl, s0, L = (P["T"], P["a"], P["b"], P["delta"], P["s0"], P["L"])
@@ -79,6 +80,8 @@ def simulate(
     impact = np.full((K, N), np.nan)
     t_crash = np.full((K, N), np.nan)
     traj = [] if keep_traj else None
+    if record_first:
+        first_tick = np.full(K, -1, dtype=np.int32)
     probe = [] if probe_every else None
     pstep = int(round(probe_every / dt)) if probe_every else 0
     if np.ndim(vL) == 1:
@@ -172,6 +175,10 @@ def simulate(
                     crashed[kk, ii - 1] = True
                     vn[kk, ii - 1] = 0.0
             min_ttc[hit] = 0.0
+        if record_first:
+            crossed = (ttc[:, 0] < C.TTC_STAR) | (drac[:, 0] > C.DRAC_STAR)
+            first_tick[(first_tick < 0) & crossed] = k_t
+            first_tick[(first_tick < 0) & hit[:, 0]] = k_t + 1
         x, v = (xn, vn)
         if keep_traj:
             traj.append(
@@ -201,6 +208,9 @@ def simulate(
         t_crash=t_crash,
         v0=v0,
     )
+    if record_first:
+        assert np.array_equal(first_tick >= 0, conflict[:, 0])
+        out["first_tick"] = first_tick
     if keep_traj:
         out["traj"] = traj
     out["_state"] = dict(x=x, v=v, crashed=crashed, lead_crash=lead_crash, probe=probe)
@@ -284,7 +294,11 @@ def run_one_d(meta, track, V, pop, cfg, v_init=None, probe_every=0, _st=None):
             gap_sw = s_arr
             x_start = -np.cumsum(s_arr + idm["L"], axis=1)
         n_mis = init_state_mismatch(o["init_aware"], x_start, track, fp["rvis"], idm["L"])
-        assert n_mis == 0, (meta.get("name"), "Initial visibility does not match the follower positions", n_mis)
+        assert n_mis == 0, (
+            meta.get("name"),
+            "Initial visibility does not match the follower positions",
+            n_mis,
+        )
         v_init_rep = float(np.median(v_arr))
     else:
         v_init = float(track[1][0]) if v_init is None else float(v_init)

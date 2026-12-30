@@ -12,9 +12,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
-from fogspeed.control import target_speed, safe_speed
+from fogspeed.control import safe_speed, target_speed
 from fogspeed.metrics import calibration, events
-from fogspeed.records import runs, chamber
+from fogspeed.records import chamber, runs
 
 ART = ROOT / "assets"
 PAGE = ROOT / "docs" / "index.html"
@@ -59,9 +59,7 @@ def comparisons():
         item = pairs.setdefault(r.fog, {}).setdefault(name, {})
         if r.arm in item:
             raise ValueError("Repeated empty-street run")
-        item[r.arm] = dict(
-            id=r.id, result=events(r), outcome=r.outcome, v=[round(v, 6) for v in r.speed]
-        )
+        item[r.arm] = {"id": r.id, "result": events(r), "outcome": r.outcome, "v": [round(v, 6) for v in r.speed]}
     if len(pairs) != 5 or any(len(p) != 18 for p in pairs.values()):
         raise ValueError("Expected 90 paired empty-street tests")
     for p in pairs.values():
@@ -76,7 +74,19 @@ def comparisons():
     }
 
 
-def build():
+def build(traffic=None, output=PAGE, followers=None, advice=None):
+    from visuals.advice_panel import panel as requested
+
+    if advice is None:
+        advice = requested()
+    from visuals.follower_panel import panel as by_position
+
+    if followers is None:
+        followers = by_position()
+    from visuals.traffic_panel import panel
+
+    if traffic is None:
+        traffic = panel()
     PAGE.parent.mkdir(exist_ok=True)
     template = (HERE / "panel.svg").read_text(encoding="utf8")
     lanes = ""
@@ -93,16 +103,52 @@ def build():
     code = (HERE / "track.svg").read_text(encoding="utf8").replace("<!--PANELS-->", lanes)
     js = (HERE / "replay.js").read_text(encoding="utf8")
     body = (HERE / "page.html").read_text(encoding="utf8")
+    # Both the overview and replay use the same road surface, lights and vehicles.
+    start, stop = code.index("<defs>"), code.index("</defs>") + len("</defs>")
+    body = body.replace("<!--VEHICLES-->", code[start:stop])
+    code = code[:start] + code[stop:]
     for key, file in [
+        ("/*OVERVIEWCSS*/", "overview.css"),
+        ("<!--OVERVIEW-->", "overview.html"),
+        ("/*OVERVIEWJS*/", "overview.js"),
         ("/*LABCSS*/", "explore.css"),
         ("<!--LAB-->", "explore.html"),
         ("/*LABJS*/", "explore.js"),
+        ("/*TRAFFICJS*/", "traffic.js"),
+        ("/*TRAFFICCSS*/", "traffic.css"),
+        ("<!--TRAFFIC-->", "traffic.html"),
+        ("<!--ADVICE-->", "advice.html"),
+        ("/*ADVICECSS*/", "advice.css"),
+        ("/*ADVICEJS*/", "advice.js"),
+        ("/*LIMITCSS*/", "calibrated.css"),
+        ("<!--LIMITBODY-->", "calibrated.html"),
+        ("/*LIMITJS*/", "calibrated.js"),
     ]:
         body = body.replace(key, (HERE / file).read_text(encoding="utf8"))
     body = body.replace("<!--DATA-->", json.dumps(comparisons(), separators=(",", ":"), allow_nan=False))
     data = json.dumps(samples(), separators=(",", ":"), allow_nan=False)
     body = body.replace("<!--REPLAY-->", code).replace("/*SCRIPT*/", js).replace("<!--RECORDS-->", data)
-    PAGE.write_text(body, encoding="utf8")
+    body = body.replace("<!--TRAFFICDATA-->", json.dumps(traffic, separators=(",", ":"), allow_nan=False))
+    body = body.replace(
+        "<!--FOLLOWERDATA-->", json.dumps(followers, separators=(",", ":"), allow_nan=False)
+    )
+    from visuals.queue_panel import panel as queue_data
+
+    body = body.replace(
+        "<!--QUEUEDATA-->", json.dumps(queue_data(), separators=(",", ":"), allow_nan=False)
+    )
+    body = body.replace("<!--ADVICEDATA-->", json.dumps(advice, separators=(",", ":"), allow_nan=False))
+    from visuals.calibrated_panel import panel as limits_data
+
+    body = body.replace(
+        "<!--LIMITDATA-->", json.dumps(limits_data(), separators=(",", ":"), allow_nan=False)
+    )
+    from visuals.overview_panel import panel as landing
+
+    body = body.replace(
+        "<!--OVERVIEWDATA-->", json.dumps(landing(), separators=(",", ":"), allow_nan=False)
+    )
+    output.write_text(body, encoding="utf8")
 
 
 def capture():
@@ -112,11 +158,11 @@ def capture():
     ART.mkdir(exist_ok=True)
     frames, durations = [], []
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = p.chromium.launch(args=["--disable-gpu"])
         page = browser.new_page(viewport={"width": 1200, "height": 648})
         errors = []
         page.on("pageerror", lambda exc: errors.append(str(exc)))
-        page.goto(PAGE.as_uri())
+        page.goto(PAGE.as_uri() + "#braking")
         page.add_style_tag(
             content="main{max-width:none;padding:0} nav,header,.toolbar,.actions,"
             "details,p,a{display:none}body{background:white} #replay{width:1200px}"

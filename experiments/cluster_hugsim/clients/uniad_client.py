@@ -233,9 +233,14 @@ def main():
             if plan is None or k - plan["k"] >= a.replan_every:
                 ti = time.time()
                 with torch.no_grad():
+                    if info.get("clear_previous_bev", False):
+                        model.prev_bev = None
+                    rec["reset_bev"] = bool(info.get("clear_previous_bev", False))
                     img, metas, l2g_t, l2g_r, ts, cmd = parse(
                         obs, info, a.rgb_as_is, LiDARInstance3DBoxes
                     )
+                    rec["cb_v"] = float(metas[0]["can_bus"][13])
+                    rec["cb_acc"] = float(metas[0]["can_bus"][7])
                     trk, rp = uniad_forward(model, img, metas, l2g_t, l2g_r, ts, cmd, first=n_plan == 0)
                 traj = rp["sdc_traj"][0].detach().float().cpu().numpy().reshape(-1, 2)[:6]
                 c, s = (np.cos(pose[2]), np.sin(pose[2]))

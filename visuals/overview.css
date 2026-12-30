@@ -1,0 +1,72 @@
+main nav a{padding:8px 12px;font-size:16px}
+#overview-view{--edge:#cddde4;--ink:#102c3c;color:var(--ink)}
+.fog-hero{display:grid;grid-template-columns:minmax(255px,.8fr) 1.2fr;gap:32px;align-items:center;background:linear-gradient(112deg,#071928,#123849);color:white;border-radius:18px;padding:30px 36px}
+.fog-intro h1{font-size:clamp(38px,4.7vw,60px);letter-spacing:-2.7px;line-height:1}
+.fog-intro h1 span{color:#63e2ca}
+.fog-intro p{margin:16px 0 0;max-width:375px;line-height:1.33;font-size:clamp(18px,1.9vw,25px);font-weight:500}
+.fog-graphic svg{width:100%;display:block}
+.fog-graphic div{margin-top:14px;color:#d8e9f0;font-weight:600;text-align:center;font-size:16px;letter-spacing:.15px}
+.fog-graphic div span+span{margin:0 5px;color:#7bdaca}
+.outcome-head,.outcome-head>div,#outcome-actions,.outcome-path,.outcome-value{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.outcome-head,.outcome-value{justify-content:space-between}
+.outcome-head{margin-top:26px}
+.outcome-head h2{font-size:clamp(23px,2.5vw,31px);margin:0}
+#overview-view select{font-size:16px;font-weight:600;background:white;border:1px solid #9eb6c4;border-radius:9px;color:var(--ink)}
+#outcome-scope,#outcome-method,#outcome-note{margin:10px 0 15px;color:#375360;line-height:1.46}
+#outcome-actions button{font-weight:600;font-size:16px;color:#214252;background:white;border-radius:30px;border-color:#b0c5ce;padding:9px 17px}
+#outcome-actions button[aria-pressed="true"]{background:#0b635a;color:white;border-color:#0b635a}
+#outcome-actions button:hover{box-shadow:0 0 0 2px #89cfc4}
+#outcome-cards{display:grid;grid-template-columns:1fr 1fr;gap:15px;font-variant-numeric:tabular-nums}
+.outcome-card{background:white;padding:20px 24px 22px;border:1px solid var(--edge);border-radius:15px;min-width:0}
+.outcome-card h3{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.35px}
+.outcome-card p{margin:5px 0 16px;color:#506775;font-size:16px}
+.outcome-row+.outcome-row{margin-top:14px}
+.outcome-value{font-size:16px;gap:4px;line-height:1.26}
+.outcome-value b{font-size:27px;color:#3e6184}
+.outcome-value b span{margin-right:12px;font-size:16px;color:#516874;font-weight:500}
+.outcome-row:last-child b{color:#087161}
+.outcome-bar{height:10px;background:#e7eff1;border-radius:5px;margin-top:6px;overflow:hidden}
+.outcome-bar i{display:block;height:100%;background:#567a9b;border-radius:5px}
+.outcome-row:last-child i{background:#108979}
+#outcome-note{font-weight:600;margin:15px 0 19px}
+.outcome-path{gap:8px 26px}
+.outcome-path a{font-weight:700;text-underline-offset:4px;color:#096555}
+.outcome-path a span{display:inline-block}
+.outcome-details{margin:20px 0}
+@media(max-width:990px){
+  .fog-hero{padding:25px;gap:19px}
+  .fog-graphic div{font-size:15px}
+  .outcome-head>div{gap:8px}
+  .outcome-card{padding:16px}
+  .outcome-value b{font-size:24px}
+  .outcome-value b span{font-size:15px;margin-right:8px}
+  main nav a{font-size:15px;padding:8px 10px}
+}
+@media(max-width:740px){
+  .fog-hero{grid-template-columns:1fr;padding:20px 18px 17px;gap:15px}
+  .fog-intro p{margin-top:10px;max-width:none}
+  .fog-graphic div{margin-top:8px;font-size:14px}
+  .fog-graphic svg{max-width:480px;margin:auto}
+  #outcome-cards{grid-template-columns:1fr;gap:10px}
+  .outcome-head{margin-top:18px;gap:8px}
+  .outcome-head>div,#outcome-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  #overview-view select{font-size:15px;min-width:0;padding:9px 5px;width:100%}
+  #outcome-actions button{font-size:15px;padding:9px 4px;border-radius:10px}
+  #outcome-scope,#outcome-method,#outcome-note,.outcome-path,.outcome-details{font-size:16px}
+  .outcome-card h3{font-size:19px}
+  .outcome-card p{font-size:15px;margin-bottom:12px}
+  main nav a{font-size:14px;padding:8px 4px}
+}
+@media(max-width:455px){.outcome-head>div{grid-template-columns:1fr}}
+@media(max-width:369px){
+  .outcome-card{padding:14px}
+  .outcome-value{flex-wrap:wrap;font-size:15px}
+  .outcome-value b{font-size:22px}
+  .outcome-value b span{font-size:14px}
+  .fog-graphic div span+span{margin:0}
+  #outcome-actions button{font-size:14px}
+}
+@media(max-width:990px){.road-labels{font-size:24px}}
+@media(max-width:740px){.road-labels{font-size:21px}}
+@media(max-width:525px){.road-labels{font-size:26px}.fog-graphic svg{overflow:visible}}
+@media(max-width:395px){.road-labels{font-size:30px}.fog-graphic div{margin-top:12px}}
