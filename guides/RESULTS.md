@@ -263,7 +263,7 @@ The [image timing check](../results/capture.jsonl.gz) moves advice to the instan
 
 ### Timing the advice
 
-The [offset records](../results/advice_offset.jsonl.gz) preserve the identities of the ten drivers in each of 200 platoons. The [timing curve](../fogspeed/timing_curve.py) checks both speed rules at 107 action times from 24 s before image capture to 2 s after it. A time before the start of an approach maps to fog entry. The [interactive plot](https://tequila7437.github.io/FogSpeed/#lead) displays the interval from −15 to +2 s. The camera takes the first image that leads to detection at zero. Its report arrives 0.7 s later.
+The [offset records](../results/advice_offset.jsonl.gz) preserve the identities of the ten drivers in each of 200 platoons. The [timing curve](../fogspeed/timing_curve.py) checks both speed rules at 107 action times from 24 s before image capture to 2 s after it. A time before the start of an approach maps to fog entry. The interactive plot in `docs/index.html` displays the interval from −15 to +2 s. The camera takes the first image that leads to detection at zero. Its report arrives 0.7 s later.
 
 | Action time | Safe platoon stops with FogSpeed | With the standard rule | Replays with contact under FogSpeed | Mean travel under FogSpeed |
 |---|---:|---:|---:|---:|
@@ -657,7 +657,7 @@ On empty streets, passes change from 26 to 25. In the approaches, qualifying sto
 
 ## Driving records
 
-This section describes the [version 1.0.0](https://github.com/Tequila7437/FogSpeed/tree/v1.0.0) trace format. The [four-policy inventory](#matched-driving-records) above counts each study drive once. Some drives appear in both collections.
+This section describes the trace format used in version 1.0.0. The [four-policy inventory](#matched-driving-records) above counts each study drive once. Some drives appear in both collections.
 
 [`runs.csv`](../results/runs.csv) and [`series.jsonl.gz`](../results/series.jsonl.gz) share a four-digit run ID. Each JSON line has a speed array `v` in m/s sampled every 0.1 s. The stopped-car runs add the clearance array `gap` in metres and the terminal speed and gap in `end`. The terminal state appears at the end of the animation. The speed tests use samples taken before each control update.
 

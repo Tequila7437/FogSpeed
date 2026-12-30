@@ -2,7 +2,7 @@
 
 [Project](../README.md) · [Recorded results](REPRODUCE.md) · [Dataset and model access](SOURCES.md)
 
-The [four-policy study](#matched-driving-tests) uses a policy, phase and scenario to identify a drive. The [16,784-drive inventory](../fogspeed/inventory.py) includes the matched tests and separate steering and transfer tests. The earlier study used numeric identifiers for 4,058 runs, including the [paired animation](https://tequila7437.github.io/FogSpeed/#0732).
+The [four-policy study](#matched-driving-tests) uses a policy, phase and scenario to identify a drive. The [16,784-drive inventory](../fogspeed/inventory.py) includes the matched tests and separate steering and transfer tests. The earlier study used numeric identifiers for 4,058 runs, including the two runs shown in `assets/replay.gif`.
 
 ## Trace a drive from its ID
 

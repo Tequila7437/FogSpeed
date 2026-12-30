@@ -6,8 +6,6 @@ authors:
   - family-names: Cao
     given-names: Hongsen
     affiliation: Queen Mary University of London
-repository-code: "https://github.com/Tequila7437/FogSpeed"
-url: "https://tequila7437.github.io/FogSpeed/"
 version: "2.0.1"
 date-released: "2026-12-30"
 keywords:

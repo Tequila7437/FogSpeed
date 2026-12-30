@@ -50,8 +50,6 @@ nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 21px;paddi
 nav a{padding:8px 16px;text-decoration:none;color:#2a4958;border-radius:8px;font-weight:700}
 nav a:hover{background:#d5e2e7}
 nav a[aria-current]{background:#102c3c;color:white}
-nav .source{margin-left:auto;padding-right:0;color:#096351}
-nav .source:hover{text-decoration:underline;background:transparent}
 h2{font-size:22px;letter-spacing:-.4px;margin:20px 0 8px}
 .board{background:linear-gradient(113deg,#071928,#102b3a);padding:24px;border-radius:17px;color:#fff}
 .board svg{display:block;width:100%;font:16px Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
@@ -81,7 +79,8 @@ h2{font-size:22px;letter-spacing:-.4px;margin:20px 0 8px}
 .result b{font-variant-numeric:tabular-nums}
 @media(max-width:990px){
   nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;font-size:15px;margin-bottom:14px;padding-bottom:10px}
-  nav a,nav .source{padding:8px 3px;margin:0;text-align:center}
+  nav a{padding:8px 3px;margin:0;text-align:center}
+  nav a:last-child{grid-column:1/-1}
 }
 @media(max-width:520px){
   nav{font-size:14px}
@@ -470,7 +469,6 @@ main nav a{padding:8px 12px;font-size:16px}
 <a href="#limits">Early limits</a>
 <a href="#speed">Empty streets</a>
 <a href="#calibration">Fog chamber</a>
-<a class="source" href="https://github.com/Tequila7437/FogSpeed" aria-label="View code and results on GitHub">GitHub ↗</a>
 </nav>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <linearGradient id="night" x2="0.94" y2="0.4">
@@ -606,7 +604,6 @@ main nav a{padding:8px 12px;font-size:16px}
     <p>The front camera runs at 2 Hz. Each report arrives 0.7 seconds after capture. We keep the automated vehicle’s trajectory fixed and change the desired speeds of the ten drivers behind it. Each simulated platoon has to respond to the same braking event.</p>
     <p>A stop qualifies when the automated vehicle stays on its route, avoids collisions and leaves at least 0.5 m to the stopped car. We replay 200 platoons per qualifying stop. A safe platoon stop also requires no contact among all eleven vehicles.</p>
     <p>The main comparison combines conventional fog at 10 and 20 m visibility with calibrated fog at 20 and 40 m. The second comparison uses calibrated fog at 10, 20 and 40 m. The two comparisons share the 20 and 40 m calibrated drives.</p>
-    <a href="https://github.com/Tequila7437/FogSpeed/blob/main/guides/RESULTS.md">Results and source records ↗</a>
   </details>
 </section>
 

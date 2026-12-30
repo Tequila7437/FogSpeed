@@ -121,7 +121,7 @@ python3 visuals/transfer.py --steering
 
 [Benchmark](../fogspeed/benchmark.py) reports the clear-weather checks, PandaSet transfer and fixed-speed inputs. [Cohort](../fogspeed/cohort.py) checks every street, weather, seed and configuration before reporting counts. [Matched](../fogspeed/matched.py) reports paired changes and confidence intervals by street. [Pairs](../fogspeed/pairs.py) gives the two components of the change in joint success. [Reliability](../fogspeed/reliability.py) calculates calibration error for the shared observer on real road images. [Road mix](../fogspeed/road_mix.py) gives every weather group the same vehicle prevalence and distance distribution.
 
-Run `python3 -m fogspeed.cohort --simulate` to repeat the follower simulations from recorded speeds and verify the counts. [Compare the four policies online](https://tequila7437.github.io/FogSpeed/#traffic) or open `docs/index.html` from the downloaded repository and select **Traffic risk**.
+Run `python3 -m fogspeed.cohort --simulate` to repeat the follower simulations from recorded speeds and verify the counts. To compare the four policies, open `docs/index.html` and select **Traffic risk**.
 
 ### Conflicts and contact in following traffic
 
@@ -251,7 +251,7 @@ python3 visuals/warning.py
 python3 visuals/replay.py
 ```
 
-These commands rebuild the original plots, the timing and traffic figures and the self-contained [interactive page](../docs/index.html). The page works from disk and makes no data requests.
+These commands rebuild the original plots, the timing and traffic figures and the offline viewer in `docs/index.html`. The page works from disk and makes no data requests.
 
 ```bash
 python3 -m pip install -r requirements/visuals.txt

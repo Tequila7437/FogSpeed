@@ -4,97 +4,85 @@
 
 Hongsen Cao, Pak Hung Chan, Mona Jaber and Valentina Donzella · Queen Mary University of London
 
-[**Explore the results**](https://tequila7437.github.io/FogSpeed/) · [Timing curve](https://tequila7437.github.io/FogSpeed/#lead) · [Driving replay](https://tequila7437.github.io/FogSpeed/#0732) · [Reproduction guide](guides/REPRODUCE.md) · [Citation](CITATION.cff)
+By the time a camera detects a stopped car in fog, the approaching vehicle may already be too close to stop. FogSpeed uses the available sight distance to slow the automated vehicle before detection. It also recommends a speed for the drivers behind it, accounting for how far they can see and how quickly they react.
 
-**When should drivers slow down for a car they cannot yet see?** In fog, the first clear view may come too late for a safe stop. The drivers behind an automated vehicle can run out of room even earlier. When simulated drivers waited for the first detection report, 6,556 replays ended in a rear-end collision. In **4,364 of those replays**, vehicles had already made contact by the time the camera captured the image that triggered the report.
-
-FogSpeed uses Sight-Distance Speed Control to select two speeds before detection. The safety layer adjusts the motion inputs and planned speed of the automated vehicle. A separate detector triggers braking. The ten drivers behind the vehicle receive a common speed recommendation that accounts for differences in how far they can see and how quickly they react.
-
-## How early should the drivers act?
-
-We held the automated vehicle’s trajectory fixed and changed when the ten simulated drivers adopted the same speed advice. Acting at fog entry reduced the share of replays with a rear-end collision from **17.7% to 0.9%**. In calibrated fog alone, the rate fell from **18.4% to 0.8%**.
+**16,784 simulated drives · 4 driving policies · 64,000 approach and platoon pairs**
 
 <p align="center">
-  <a href="https://tequila7437.github.io/FogSpeed/#lead"><img src="assets/offset.svg" width="660" alt="The share of safe platoon stops rises from 47.6% at the first report to 52.5% three seconds before image capture and 57.3% at fog entry. The chart compares FogSpeed with a standard stopping rule."></a>
+  <img src="assets/replay.gif" width="840" alt="Two Alpamayo 1.5 runs on the same street at 20 m visibility. The upper vehicle collides with the stopped car. The lower vehicle slows before detection and stops clear.">
 </p>
 
-We paired each of 320 approaches with 200 platoons. The automated vehicle stopped safely in 185 approaches, giving **37,000 replays** in which to measure rear-end collisions. The success rate includes **all 64,000 pairs**. A pair succeeds when the automated vehicle stops safely and no driver hits the vehicle ahead. A failed approach counts as 200 failures.
+At 20 m visibility, the detector in the upper run reports the car with **8.27 m** left. Braking takes **9.66 m**. In the lower run, FogSpeed has already slowed the vehicle. The vehicle needs **2.94 m** to brake and has **7.91 m** available.
 
-| When drivers act | Replays with a rear-end collision | Safe platoon stops |
+## When should the drivers behind slow down?
+
+We held the automated vehicle’s trajectory fixed and varied when the ten following drivers acted on the same advice. Waiting for the first detection report led to rear-end collisions in **6,556 of 37,000 replays (17.7%)**. Acting at fog entry reduced that count to **351 (0.9%)**.
+
+<p align="center">
+  <img src="assets/offset.svg" width="650" alt="Safe platoon stops with FogSpeed and a standard stopping rule. Acting at the first report gives 47.6% success with FogSpeed. Acting three seconds before image capture gives 52.5%, and six seconds before gives 55.9%.">
+</p>
+
+Time zero marks the image that first reveals the stopped car to the detector. The report arrives 0.7 seconds later. In **4,364 of the 6,556 replays** with a collision, the vehicles had already made contact by time zero.
+
+A safe platoon stop requires the automated vehicle to stop safely and all ten drivers to avoid a collision. We count all **320 approaches × 200 platoons** when measuring success. The 185 approaches in which the automated vehicle stopped safely yielded the 37,000 replays used to measure rear-end collisions.
+
+| Action time | FogSpeed | Standard |
 |---|---:|---:|
-| First report, 0.7 s after image capture | 6,556 / 37,000 (17.7%) | 30,444 / 64,000 (47.6%) |
-| Image capture | 5,754 / 37,000 (15.6%) | 31,246 / 64,000 (48.8%) |
-| Fog entry | **351 / 37,000 (0.9%)** | **36,649 / 64,000 (57.3%)** |
+| First report | 47.6% | 41.8% |
+| Image capture | 48.8% | 42.6% |
+| 3 s before capture | 52.5% | 45.8% |
+| Fog entry | **57.3%** | **48.7%** |
 
-[Move the time of action](https://tequila7437.github.io/FogSpeed/#lead) · [Compare fog conditions and policies](https://tequila7437.github.io/FogSpeed/#overview) · [Inspect the paired records](guides/RESULTS.md#timing-the-advice)
+The standard stopping rule allows 2.5 seconds to react and assumes braking at 3.4 m/s². With advice at fog entry, drivers traveled 35.53 m on average in the first eight seconds with FogSpeed and 42.67 m with the standard rule.
 
-## What does earlier advice cost?
+## Driving results across four policies
 
-At fog entry, a standard stopping rule with a 2.5 s reaction time and 3.4 m/s² braking yielded 48.7% safe platoon stops. FogSpeed reached 57.3%. In the first eight seconds, following drivers traveled **35.53 m** on average with FogSpeed and **42.67 m** with the standard rule.
+Calibrating simulated fog against fog chamber recordings reduced the median sight-distance error from **55.4% to 26.7%**. We tested Alpamayo 1.5, UniAD, Latent TransFuser (LTF) and DrivoR in 4,196 closed-loop simulations per policy.
 
-At the same mean travel as FogSpeed, the best mixture of fixed limits reached 47.9%. A [two-step strategy](guides/RESULTS.md#using-the-first-report-as-a-signal-to-change-speed) matched 57.3%. FogSpeed drivers traveled 31% less at 10 m visibility and 44% farther at 40 m visibility than drivers using that mixture.
+Each arrow shows the change from the original policy to the same policy with FogSpeed. For each policy, we counted speed and steering failures in 90 empty-street tests and crashes in 80 approaches to a stopped car.
 
-The [camera experiment](guides/RESULTS.md#visibility-from-the-first-image) used the road brightness in the first image to set the advice. Of 80 distinct initial views across five fog conditions, 36 gave estimates within 20% of the true visibility and 15 gave no estimate. With a fallback of 3.65 m/s, the advice yielded **55.2%** safe platoon stops in the main comparison.
-
-## How does the automated vehicle stop?
-
-[![Two recorded Alpamayo 1.5 drives on the same street. With the detector alone the vehicle collides. With the safety layer it slows before detection and stops clear of the car.](assets/replay.gif)](https://tequila7437.github.io/FogSpeed/#0732)
-
-In the [upper run](https://tequila7437.github.io/FogSpeed/#1284) the first report arrives with **8.27 m** left. At 7.61 m/s, braking immediately at 3 m/s² takes **9.66 m**. In the [paired run](https://tequila7437.github.io/FogSpeed/#0732), the vehicle has slowed before detection. It needs **2.94 m** to brake and has **7.91 m** available. The animation uses recorded speeds and clearances.
-
-We ran **16,784 closed-loop drives**, 4,196 for each policy. The table compares each original policy with its safety layer on the same streets, in the same fog and with the same seeds. The detector checked three cameras at 10 Hz without delay.
-
-| Policy | Speed failures per 90 empty-street tests | Steering failures per 90 tests | Collisions per 80 approaches |
+| Policy | Speed | Steering | Crashes |
 |---|---:|---:|---:|
 | Alpamayo 1.5 | 71 → 1 | 13 → 24 | 25 → 0 |
 | UniAD | 63 → 0 | 37 → 36 | 0 → 0 |
-| Latent TransFuser (LTF) | 19 → 2 | 53 → 63 | 4 → 0 |
+| LTF | 19 → 2 | 53 → 63 | 4 → 0 |
 | DrivoR | 55 → 4 | 2 → 14 | 16 → 0 |
-| **All four** | **208 → 7 of 360** | **105 → 137 of 360** | **45 → 0 of 320** |
+| **Total** | **208 → 7 of 360** | **105 → 137 of 360** | **45 → 0 of 320** |
 
-A speed failure means driving too fast for the available sight distance or stopping needlessly. Steering failures increased for three policies. The layer leaves steering to the policy. On 11 additional PandaSet streets, the layer reduced speed failures from 251 to 29 in 440 tests. Of the 23 approaches that originally ended in collisions, 21 ended in safe stops and two in steering failures.
+A speed failure means driving too fast for the available sight distance or stopping needlessly. The safety layer leaves steering to each policy. Steering failures increased for three of the four policies.
 
-The traffic experiments used **one camera at 2 Hz with a 0.7 s delay**. The layer alone left nine collisions in 320 approaches. Limiting the planned path to the distance the vehicle would cover under immediate braking prevented all nine. With this limit, the share of safe platoon stops was **19.9%** with neither intervention, **28.6%** with the layer alone, **41.8%** with early advice alone and **57.3%** with both.
+The matched driving tests used three cameras at 10 Hz without delay. The platoon tests used one camera at 2 Hz with a 0.7-second delay. For the platoon tests, FogSpeed also limited the planned path to the distance the vehicle would travel under immediate braking.
 
-[Empty streets](https://tequila7437.github.io/FogSpeed/#speed) · [Braking and following traffic](https://tequila7437.github.io/FogSpeed/#traffic) · [Steering assistance](guides/RESULTS.md#steering-assistance) · [Transfer to new streets](guides/RESULTS.md#timing-on-the-transfer-streets)
+## Run locally
 
-## How closely does the simulation match real fog?
-
-[Calibration against real fog](https://tequila7437.github.io/FogSpeed/#calibration) reduced the median multiplicative error in sight distance from 55.4% to 26.7%. Across 17 chamber tests, the number of simulated sight distances within 0.8 to 1.25 times the real value rose from three to eight.
-
-We checked the detector on [1,421 real road images](guides/RESULTS.md#real-road-images) from Seeing Through Fog. In dense fog, it detected cars in 381 of 424 positive frames and raised seven false alarms in 113 negative frames. The driving and platoon experiments used simulation on nearly straight streets.
-
-[![Detection reliability by fog density and the probability of a positive response with distance.](assets/observer.svg)](guides/RESULTS.md#real-road-images)
-
-## Reproduce the results
-
-The analysis uses Python 3.10 or later and the recorded numerical results in this repository. It runs on a CPU.
+Open `docs/index.html` in a browser for offline playback. To analyze the recorded results on a CPU, run these commands from the project root with Python 3.10 or later.
 
 ```bash
-git clone https://github.com/Tequila7437/FogSpeed.git
-cd FogSpeed
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements/render.txt
-sha256sum -c SHA256SUMS
 python3 -m fogspeed
 ```
 
-| Goal | Command or guide |
-|---|---|
-| Export the main counts | `python3 -m fogspeed --json` |
-| Compare the two rules across 107 action times | `python3 -m fogspeed.timing_curve` |
-| Check visibility estimates and their traffic effects | `python3 -m fogspeed.visibility_images` and `python3 -m fogspeed.camera_advice` |
-| Test the analysis | `python3 -m unittest discover -s tests -v` |
-| Explore the results offline | Open [`docs/index.html`](docs/index.html) from the downloaded repository |
-| Rebuild figures and replay simulations | [Reproduction guide](guides/REPRODUCE.md) |
-| Run the policies with original data and weights | [Experiment setup](guides/EXPERIMENTS.md) · [Data and models](guides/SOURCES.md) |
-| Reproduce the earlier three-policy study | [Version 1.0.0](https://github.com/Tequila7437/FogSpeed/tree/v1.0.0) or `python3 -m fogspeed --archive` |
+Run `python3 -m fogspeed.timing_curve` to compare two speed rules at 107 action times. Run `python3 -m unittest discover -s tests` to check the analysis.
 
-[Data and model sources](guides/SOURCES.md) · [References](references.bib) · [Data and software terms](NOTICE.md) · [Cite the study](CITATION.cff)
+## Project files
+
+| Directory | Contents |
+|---|---|
+| `fogspeed/` | Speed control, traffic simulation and analysis |
+| `experiments/` | Policy interfaces, simulator clients and experiment scripts |
+| `configs/` | Run settings and input manifests |
+| `results/` | Recorded drives, detector outputs and platoon outcomes |
+| `visuals/` | Scripts that build the figures and offline viewer |
+| `assets/` and `docs/` | Figures, animation and interactive results |
+| `guides/` | Reproduction steps, metric definitions and data sources |
+| `requirements/` and `tests/` | Dependencies and tests |
+
+Use `guides/REPRODUCE.md` to rebuild the figures and `guides/EXPERIMENTS.md` to run new drives. `guides/SOURCES.md` lists the datasets, model weights and licenses.
 
 ## Acknowledgments
 
-We thank Cerema and the ROADVIEW team for the REHEARSE fog chamber recordings. We are grateful to the teams behind the Pixel-Accurate Depth Benchmark, Seeing Through Fog, ACDC and the Zenseact Open Dataset for sharing their [fog data](guides/SOURCES.md#real-fog).
+We thank Cerema and the ROADVIEW team for the REHEARSE fog chamber recordings. We thank the teams behind the Pixel-Accurate Depth Benchmark, Seeing Through Fog, ACDC and the Zenseact Open Dataset for sharing their fog data.
 
-We also thank the teams behind nuScenes, NVIDIA PhysicalAI Autonomous Vehicles, PandaSet, the Waymo Open Dataset, KITTI-360, nuPlan and 3DRealCar for sharing their data, and XDimLab for the [HUGSIM street reconstructions](guides/SOURCES.md#driving-data-and-reconstructions).
+We also thank the providers of nuScenes, NVIDIA PhysicalAI Autonomous Vehicles, PandaSet, the Waymo Open Dataset, KITTI-360, nuPlan and 3DRealCar for sharing their data, and XDimLab for the HUGSIM street reconstructions.
